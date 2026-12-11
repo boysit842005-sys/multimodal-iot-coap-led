@@ -1,0 +1,11 @@
+﻿bg_load_pdr,check_rate,coap_etx,coap_rtt_median_ms,coap_rtt_p95_ms,condition,confirmed,delivery_rate,est_radio_power_mw,etx_mean,fragmentation_rate_pct,goodput_cmd_per_s,goodput_payload_Bps,http_rtt_median_ms,http_rtt_p95_ms,mac,mean_retransmissions,netstat_available,no_receiver_pct,node_lock_wait_median_ms,protocol_overhead_pct,queue_occ_mean,radio_duty_cycle_pct,radio_throughput_Bps,rdc,seed,sent,stale,topology,unknown
+0.8829,8,1.2333,81.55,3075.29,congested,60,1.0,64.5512,,0.0,0.7782,36.187,123.383,3162.299,nullmac,0.2333,False,0.38,0.0,99.72,,98.81,1243.79,nullrdc,1,60,0,1hop,0
+0.873,8,1.2167,82.25,2644.99,congested,60,1.0,62.1396,,0.0,0.853,39.663,113.279,2662.856,nullmac,0.2167,False,0.54,0.0,99.6,,95.11,1144.41,nullrdc,2,60,0,1hop,0
+0.8685,8,1.1167,68.25,2602.05,congested,60,1.0,62.9789,,0.0,1.1036,51.32,120.18,2641.142,nullmac,0.1167,False,0.34,0.0,99.57,,96.4,1234.23,nullrdc,3,60,0,1hop,0
+0.8725,8,1.15,78.85,2860.27,congested,60,1.0,63.2614,,0.0,1.0002,46.511,120.05,2900.52,nullmac,0.15,False,0.45,0.0,99.56,,96.835,1263.75,nullrdc,4,60,0,1hop,0
+0.8688,8,1.15,75.0,2702.07,congested,59,0.9833,64.8669,,0.0,0.9069,42.18,118.14,2731.034,nullmac,0.15,False,0.29,0.0,99.51,,99.22,1064.54,nullrdc,5,60,0,1hop,1
+,8,1.0,71.4,90.095,light,60,1.0,64.6076,,0.27,1.6581,77.1,99.607,126.568,nullmac,0.0,False,0.27,0.0,95.97,,98.7925,48.78,nullrdc,1,60,0,1hop,0
+,8,1.0,62.75,70.27,light,60,1.0,65.2826,,0.0,1.6466,76.568,107.877,127.451,nullmac,0.0,False,0.0,0.0,95.81,,99.83,112.32,nullrdc,2,60,0,1hop,0
+,8,1.0,67.8,81.76,light,60,1.0,64.3473,,0.0,1.6774,77.997,92.66,114.468,nullmac,0.0,False,0.0,0.0,95.91,,98.395,59.22,nullrdc,3,60,0,1hop,0
+,8,1.0,64.5,73.83,light,60,1.0,62.69,,0.0,1.6422,76.364,107.258,125.572,nullmac,0.0,False,0.0,0.0,95.7,,95.8675,151.01,nullrdc,4,60,0,1hop,0
+,8,1.0,69.8,83.625,light,60,1.0,64.8019,,0.0,1.6118,74.949,119.192,143.336,nullmac,0.0,False,0.0,0.0,95.77,,99.09,116.34,nullrdc,5,60,0,1hop,0

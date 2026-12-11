@@ -1,0 +1,10 @@
+# Host side (Windows, Python 3.13). The gateway uses only the standard library.
+# Minimum versions; after installing, pin exact versions for the report with:
+#   python -m pip freeze > requirements.lock.txt
+mediapipe>=0.10.14
+opencv-contrib-python>=4.8
+vosk>=0.3.45
+sounddevice>=0.4.6
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8          # experiments/plot_results.py (report charts)

@@ -1,0 +1,1 @@
+command_id,source,gesture,device_id,action,confidence,capture_monotonic_ms,recognized_monotonic_ms,confirmed_monotonic_ms,frame_to_callback_ms,stable_hold_ms,utc

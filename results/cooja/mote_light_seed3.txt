@@ -1,0 +1,239 @@
+00:00.534	ID:6	Rime started with address 0.18.116.6.0.6.6.6
+00:00.543	ID:6	MAC 00:12:74:06:00:06:06:06 Contiki-2.6-2450-geaa8760 started. Node id is set to 6.
+00:00.552	ID:6	nullsec nullmac nullrdc, channel check rate 128 Hz, radio channel 26, CCA threshold -45
+00:00.563	ID:6	Tentative link-local IPv6 address fe80:0000:0000:0000:0212:7406:0006:0606
+00:00.566	ID:6	[BOOT] /actuator protocol v3 (seq,id,ON|OFF)
+00:00.725	ID:5	Rime started with address 0.18.116.5.0.5.5.5
+00:00.735	ID:5	MAC 00:12:74:05:00:05:05:05 Contiki-2.6-2450-geaa8760 started. Node id is set to 5.
+00:00.743	ID:5	nullsec nullmac nullrdc, channel check rate 128 Hz, radio channel 26, CCA threshold -45
+00:00.754	ID:5	Tentative link-local IPv6 address fe80:0000:0000:0000:0212:7405:0005:0505
+00:00.758	ID:5	[BOOT] /actuator protocol v3 (seq,id,ON|OFF)
+00:01.035	ID:4	Rime started with address 0.18.116.4.0.4.4.4
+00:01.044	ID:4	MAC 00:12:74:04:00:04:04:04 Contiki-2.6-2450-geaa8760 started. Node id is set to 4.
+00:01.053	ID:4	nullsec nullmac nullrdc, channel check rate 128 Hz, radio channel 26, CCA threshold -45
+00:01.064	ID:4	Tentative link-local IPv6 address fe80:0000:0000:0000:0212:7404:0004:0404
+00:01.067	ID:4	[BOOT] /actuator protocol v3 (seq,id,ON|OFF)
+00:01.206	ID:1	Rime started with address 0.18.116.1.0.1.1.1
+00:01.216	ID:1	MAC 00:12:74:01:00:01:01:01 Contiki-2.6-2450-geaa8760 started. Node id is set to 1.
+00:01.225	ID:1	nullsec nullmac nullrdc, channel check rate 128 Hz, radio channel 26, CCA threshold -45
+00:01.236	ID:1	Tentative link-local IPv6 address fe80:0000:0000:0000:0212:7401:0001:0101
+00:01.239	ID:1	Starting 'Border router process' 'Web server'
+01:28.256	ID:1	?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?P?PGot configuration message of type P
+01:28.258	ID:1	Setting prefix aaaa::
+01:29.240	ID:1	Server IPv6 addresses:
+01:29.243	ID:1	 aaaa::212:7401:1:101
+01:29.246	ID:1	 fe80::212:7401:1:101
+02:24.216	ID:4	[ACTUATOR] seq=1354598701 id=df0a53b0363c4fcdbb75b0b66539fad4 result=applied state=ON
+02:24.810	ID:5	[ACTUATOR] seq=1354599304 id=7fabd402f9a849a9950bd639f3a67481 result=applied state=ON
+02:25.389	ID:6	[ACTUATOR] seq=1354599897 id=c1cd485f26684b98907104163746fcbd result=applied state=ON
+02:25.983	ID:4	[ACTUATOR] seq=1354600489 id=80130ab16f7945cebe2a121d30df61e7 result=applied state=OFF
+02:26.577	ID:5	[ACTUATOR] seq=1354601092 id=c61617fc231546a28e9226ec32ff6096 result=applied state=OFF
+02:27.171	ID:6	[ACTUATOR] seq=1354601679 id=e44fcdc02bc04bbdb8424ae7b2f50651 result=applied state=OFF
+02:27.765	ID:4	[ACTUATOR] seq=1354602270 id=e366176ffd5846d1bc2679ffcdc8a02e result=applied state=ON
+02:28.342	ID:5	[ACTUATOR] seq=1354602861 id=e03ca53e2e59461a93b60885b836a51c result=applied state=ON
+02:28.936	ID:6	[ACTUATOR] seq=1354603443 id=9a684bf8ffe64bbca1cfb7734a7b0901 result=applied state=ON
+02:29.515	ID:4	[ACTUATOR] seq=1354604033 id=0e0357621a1e462a9f524ee4ad07c2f6 result=applied state=OFF
+02:30.108	ID:5	[ACTUATOR] seq=1354604623 id=34949a5ba7b44e238d07953cdf0c6570 result=applied state=OFF
+02:30.122	ID:1	# [1024 bytes, no line ending]: `6?...
+02:30.702	ID:6	[ACTUATOR] seq=1354605216 id=1d632618c0f8498a816715519b40c6ae result=applied state=OFF
+02:31.296	ID:4	[ACTUATOR] seq=1354605807 id=c0bce79fa9c34bf8b6e7825c5c714169 result=applied state=ON
+02:31.889	ID:5	[ACTUATOR] seq=1354606399 id=281c76c27f784053a8536d209adee23f result=applied state=ON
+02:32.482	ID:6	[ACTUATOR] seq=1354606992 id=f902feb4dd3e402d921cec93347b9342 result=applied state=ON
+02:33.062	ID:4	[ACTUATOR] seq=1354607579 id=ae4496d767dd40f5bed6117469995a6b result=applied state=OFF
+02:33.670	ID:5	[ACTUATOR] seq=1354608168 id=cb39082133394afdb568bde3fd4fdf8b result=applied state=OFF
+02:34.249	ID:6	[ACTUATOR] seq=1354608766 id=75aa66aaa5984a9dbd9f089609aeae68 result=applied state=OFF
+02:34.264	ID:1	dDtzK 34949a5ba7b44e238d07953cdf0c6570,OFF`7?t37cdD[ 1d632618c0f8498a816715519b40c6ae,OFF`6?t36dDcd c0bce79fa9c34bf8b6e7825c5c714169,ON`6?t3x67dD9Z 281c76c27f784053a8536d209adee23f,ON`6?t36dD]\ f902feb4dd3e402d921cec93347b9342,ON`7?t37OdD6M ae4496d767dd40f5bed6117469995a6b,OFF`7?t372dD1tB cb39082133394afdb568bde3fd4fdf8b,OFF`7?t3s7adD
+02:34.843	ID:4	[ACTUATOR] seq=1354609352 id=5b06116f9236418686bc5a024d0bb66f result=applied state=ON
+02:35.435	ID:5	[ACTUATOR] seq=1354609952 id=b6c25d5942c643d1a57a35a9f3410ca5 result=applied state=ON
+02:36.045	ID:6	[ACTUATOR] seq=1354610551 id=b542b382b8dc4cd6b2d23f40c4856b16 result=applied state=ON
+02:36.654	ID:4	[ACTUATOR] seq=1354611158 id=2af61fd96b93437a960e5d580598b87c result=applied state=OFF
+02:37.248	ID:5	[ACTUATOR] seq=1354611767 id=b8b29da13dce4c29a7f3f152cd9a66db result=applied state=OFF
+02:37.842	ID:6	[ACTUATOR] seq=1354612353 id=d282a213e74d47bf9509a82b0042bf6b result=applied state=OFF
+02:38.437	ID:4	[ACTUATOR] seq=1354612947 id=b42c1d33b480406f899771b92759c228 result=applied state=ON
+02:39.028	ID:5	[ACTUATOR] seq=1354613537 id=937d0e86da544cec8a4f1b43545f6425 result=applied state=ON
+02:39.624	ID:6	[ACTUATOR] seq=1354614138 id=8a2775332ad54254a739ccf2fc923ab5 result=applied state=ON
+02:40.217	ID:4	[ACTUATOR] seq=1354614724 id=e1d754cb6d14467bb15504845c9a1e48 result=applied state=OFF
+02:40.811	ID:5	[ACTUATOR] seq=1354615313 id=33d29f6b4ed84ceba9a41f926d82da5e result=applied state=OFF
+02:40.822	ID:1	# [1024 bytes, no line ending]: / 75aa66aaa598...
+02:41.390	ID:6	[ACTUATOR] seq=1354615907 id=0d3cb215a5ab414bbee362322ae3d1a0 result=applied state=OFF
+02:41.999	ID:4	[ACTUATOR] seq=1354616496 id=b34f4e1558cf4d2799cf386110697d2a result=applied state=ON
+02:42.576	ID:5	[ACTUATOR] seq=1354617101 id=aa1ca93fbc714b6e82e4e70129892a5c result=applied state=ON
+02:43.186	ID:6	[ACTUATOR] seq=1354617688 id=208d4e7e44ff464b8fbb0e2ea0f11d21 result=applied state=ON
+02:43.765	ID:4	[ACTUATOR] seq=1354618284 id=d583bcfc2bdc471fb1f7454eb2c88c13 result=applied state=OFF
+02:44.358	ID:5	[ACTUATOR] seq=1354618869 id=396901cc99e54be88ce8ff3070f26da5 result=applied state=OFF
+02:44.968	ID:6	[ACTUATOR] seq=1354619468 id=58f7160f60bf435fb8257566c68ca7b0 result=applied state=OFF
+02:45.578	ID:4	[ACTUATOR] seq=1354620083 id=bc82952bc5a9424e83eea0fb7dabe43f result=applied state=ON
+02:46.184	ID:5	[ACTUATOR] seq=1354620685 id=3397226f76a54260829073e2c6631b4c result=applied state=ON
+02:46.780	ID:6	[ACTUATOR] seq=1354621296 id=faf0bb05b8e04996b5aa8392052f9fe7 result=applied state=ON
+02:46.794	ID:1	# [1024 bytes, no line ending]: 7?t...
+02:47.374	ID:4	[ACTUATOR] seq=1354621886 id=500dd7c8cb794374adacd68beac41ba1 result=applied state=OFF
+02:47.967	ID:5	[ACTUATOR] seq=1354622489 id=54680a625b3e441fa6cd0ecd37c7b679 result=applied state=OFF
+02:48.560	ID:6	[ACTUATOR] seq=1354623072 id=dc3e8dd1c22e4d71b2cae69e2026c972 result=applied state=OFF
+02:49.171	ID:4	[ACTUATOR] seq=1354623673 id=866fa8bdf71e47a8b92d3670a2eb7fc3 result=applied state=ON
+02:49.779	ID:5	[ACTUATOR] seq=1354624271 id=1691db03da2c4161824b0e6ad723bc93 result=applied state=ON
+02:50.374	ID:6	[ACTUATOR] seq=1354624886 id=7f779fa78a6941f1807d274ac8cb9d5e result=applied state=ON
+02:50.984	ID:4	[ACTUATOR] seq=1354625491 id=ba3ed5501386473697cf242bf805197a result=applied state=OFF
+02:51.577	ID:5	[ACTUATOR] seq=1354626089 id=96ad2f2cfa034f6984aa7fa4935debca result=applied state=OFF
+02:52.186	ID:6	[ACTUATOR] seq=1354626701 id=280fb693e4404465a71ea2fd7dd28aef result=applied state=OFF
+02:52.781	ID:4	[ACTUATOR] seq=1354627290 id=0c15126eee464ec9b4bfc4b77b6a3042 result=applied state=ON
+02:53.358	ID:5	[ACTUATOR] seq=1354627884 id=827c36f1b68046c8a3afbb8e38f9e0aa result=applied state=ON
+02:53.369	ID:1	# [1024 bytes, no line ending]: X faf0bb05b8e049...
+02:53.950	ID:6	[ACTUATOR] seq=1354628469 id=1bbeb9a74e404b27adaf3817f599cf46 result=applied state=ON
+02:54.561	ID:4	[ACTUATOR] seq=1354629062 id=e046d82dac53498bb1320d5ae0252a86 result=applied state=OFF
+02:54.576	ID:1	?t366_dDz9 827c36f1b68046c8a3afbb8e38f9e0aa,ON`6?t36dDt 1bbeb9a74e404b27adaf3817f599cf46,ON`7?t3,7dD
+02:55.168	ID:5	[ACTUATOR] seq=1354629673 id=a1d5a2d2ea5445b9aac9bb441f12a926 result=applied state=OFF
+02:55.748	ID:6	[ACTUATOR] seq=1354630277 id=bf8f0a48160b46b8b6cf6f7b3f40e47f result=applied state=OFF
+02:56.343	ID:4	[ACTUATOR] seq=1354630858 id=490b3e0c91fd48ceaa343c30498f6aac result=applied state=ON
+02:56.934	ID:5	[ACTUATOR] seq=1354631457 id=b4e94d778f584f71a938af409c174fd8 result=applied state=ON
+02:57.545	ID:6	[ACTUATOR] seq=1354632048 id=b248628e16574d21ab932b0815b63a5c result=applied state=ON
+02:58.156	ID:4	[ACTUATOR] seq=1354632664 id=858770e0a2ed4c18b81ad4f8f54415ff result=applied state=OFF
+02:58.717	ID:5	[ACTUATOR] seq=1354633283 id=395974597da0432e81bc69a0c58bb57d result=applied state=OFF
+02:59.312	ID:6	[ACTUATOR] seq=1354633880 id=0d6d9ea6879a428ca835b17efc095330 result=applied state=OFF
+03:00.154	ID:4	[ACTUATOR] seq=1354634729 id=t0000-304d5d-init1-1 result=applied state=OFF
+03:02.999	ID:4	[ACTUATOR] seq=1354637561 id=08ce80c72b9b47b280d4916d05d68698 result=applied state=ON
+03:03.013	ID:1	T e046d82dac53498bb1320d5ae0252a86,OFF`7?t3w7dDb] a1d5a2d2ea5445b9aac9bb441f12a926,OFF`7?t3m7ydD)Gj bf8f0a48160b46b8b6cf6f7b3f40e47f,OFF`6?t36dD	2 490b3e0c91fd48ceaa343c30498f6aac,ON`6?t3[6dDoWV b4e94d778f584f71a938af409c174fd8,ON`6?t3:6dDXe b248628e16574d21ab932b0815b63a5c,ON`7?t3&7^dD@MO 858770e0a2ed4c18b81ad4f8f54415ff,OFF`7?t37dD]8Vy 395974597da0432e81bc69a0c58bb57d,OFF`7?t37dDDS 0d6d9ea6879a428ca835b17efc095330,OFF`+?t3m+dD" t0000-304d5d-init1-1,OFF`6?t3
+03:05.545	ID:4	[ACTUATOR] seq=1354640105 id=t0001-79b19f-init1-1 result=applied state=OFF
+03:08.389	ID:4	[ACTUATOR] seq=1354642954 id=b3276d38f2a6491c952ad0248419342d result=applied state=ON
+03:08.484	ID:4	[ACTUATOR] seq=1354642955 id=5d67c77ffde34960879f9ff56738fb28 result=applied state=ON
+03:10.904	ID:4	[ACTUATOR] seq=1354645465 id=t0002-df1453-init1-1 result=applied state=OFF
+03:13.749	ID:4	[ACTUATOR] seq=1354648319 id=ced0acd60cfe440cba8ff98387d2db66 result=applied state=ON
+03:14.605	ID:1	# [1024 bytes, no line ending]: 6dD5 08ce...
+03:15.295	ID:4	[ACTUATOR] seq=1354649852 id=t0003-33992e-init1-1 result=applied state=OFF
+03:18.140	ID:4	[ACTUATOR] seq=1354652695 id=7c0f5be155164be296cb42b55fe563cc result=applied state=ON
+03:18.639	ID:4	[ACTUATOR] seq=1354653195 id=a3f73ee8419b4e4080bd17824713a06e result=applied state=OFF
+03:19.795	ID:4	[ACTUATOR] seq=1354654373 id=t0004-f0977a-init1-1 result=applied state=OFF
+03:21.234	ID:4	[ACTUATOR] seq=1354655806 id=d0e5f6a0b24d45778e0e1bd50524c18f result=applied state=ON
+03:24.185	ID:4	[ACTUATOR] seq=1354658737 id=t0005-e7c7b7-init1-1 result=applied state=OFF
+03:27.828	ID:4	[ACTUATOR] seq=1354662388 id=c8969763a2544dd09495a60082eaedf6 result=applied state=ON
+03:27.839	ID:1	# [1024 bytes, no line ending]:  OFF`?...
+03:28.951	ID:4	[ACTUATOR] seq=1354663533 id=t0006-f1fce2-init1-1 result=applied state=OFF
+03:31.794	ID:4	[ACTUATOR] seq=1354666364 id=1602a6faed8242288ad27bff5fceaa57 result=applied state=ON
+03:31.889	ID:4	[ACTUATOR] seq=1354666365 id=1b768fc8eb124f6fb55836d92498984c result=applied state=OFF
+03:34.326	ID:4	[ACTUATOR] seq=1354668909 id=t0007-f1dfe7-init1-1 result=applied state=OFF
+03:37.980	ID:1	t36OdDJSE" c8969763a2544dd09495a60082eaedf6,ON`?t3VTEvk^ ON`?t3ODTEA OFF`?t3IuTE- OFF`+?t3+zdDr t0006-f1fce2-init1-1,OFF`6?t3B6KdDTB 1602a6faed8242288ad27bff5fceaa57,ON`7?t3n7odDIm 1b768fc8eb124f6fb55836d92498984c,OFF`?t3	TEwP% OFF`?t3DTEP OFF`?t3/TE|CH OFF`+?t39+RDdD27 t0007-f1dfe7-init1-1,OFF`?t3qTEx%$, OFF`?t3D
+03:40.919	ID:4	[ACTUATOR] seq=1354673245 id=t0008-033892-init1-1 result=applied state=OFF
+03:41.230	ID:5	[ACTUATOR] seq=1354673245 id=t0008-033892-init1-2 result=applied state=OFF
+03:46.124	ID:4	[ACTUATOR] seq=1354678646 id=7770de3bc183403a811f1845af55bcc8 result=applied state=ON
+03:46.356	ID:5	[ACTUATOR] seq=1354678645 id=f79f10da225648648a8850781c5a620a result=applied state=ON
+03:47.512	ID:4	[ACTUATOR] seq=1354682077 id=t0009-5a1d48-init1-1 result=applied state=OFF
+03:50.358	ID:4	[ACTUATOR] seq=1354684940 id=1626fbc2d40545d48a1bfe83f17ee788 result=applied state=ON
+03:51.857	ID:4	[ACTUATOR] seq=1354686453 id=t0010-164ec9-init1-1 result=applied state=OFF
+03:51.868	ID:1	# [1024 bytes, no line ending]: TE#0 OFF`...
+03:55.015	ID:4	[ACTUATOR] seq=1354689602 id=6243f12bfc5c444a8f54bd6595d925b6 result=applied state=ON
+03:56.545	ID:4	[ACTUATOR] seq=1354691125 id=t0011-b56aec-init1-1 result=applied state=OFF
+03:59.406	ID:4	[ACTUATOR] seq=1354693988 id=968741177f8b4b549e1970fc607be3a2 result=applied state=ON
+03:59.890	ID:4	[ACTUATOR] seq=1354694488 id=e170e3aeb2924248a29fefeafaab53c8 result=applied state=OFF
+04:01.027	ID:4	[ACTUATOR] seq=1354695597 id=t0012-e68bff-init1-1 result=applied state=OFF
+04:03.858	ID:4	[ACTUATOR] seq=1354698452 id=b533c5d1266e4fd1b779c4bfd2d58e68 result=applied state=ON
+04:03.875	ID:1	# [1024 bytes, no line ending]: +?t...
+04:05.404	ID:4	[ACTUATOR] seq=1354699973 id=t0013-9c086f-init1-1 result=applied state=OFF
+04:08.234	ID:4	[ACTUATOR] seq=1354702834 id=d34234a809b04e62b57db3ce57ff0f90 result=applied state=ON
+04:10.778	ID:5	[ACTUATOR] seq=1354705348 id=t0014-95b75c-init1-2 result=applied state=OFF
+04:10.824	ID:4	[ACTUATOR] seq=1354705348 id=t0014-95b75c-init1-1 result=applied state=OFF
+04:13.669	ID:4	[ACTUATOR] seq=1354708260 id=40e4a51c06824455afd816e56f206756 result=applied state=ON
+04:13.903	ID:5	[ACTUATOR] seq=1354708499 id=94b9a2efacf440c78ce49a233a306d90 result=applied state=ON
+04:15.509	ID:1	# [1024 bytes, no line ending]: ,ON`?...
+04:16.201	ID:4	[ACTUATOR] seq=1354710793 id=t0015-255cc2-init1-1 result=applied state=OFF
+04:17.952	ID:4	[ACTUATOR] seq=1354712546 id=c626289f21f34ebca96db643c1ce4a72 result=applied state=ON
+04:17.967	ID:1	3`zTEE~ ON`?t3p]TEF OFF`+?t3+DdD9:m t0015-255cc2-init1-1,OFF`6?t36
+04:20.576	ID:4	[ACTUATOR] seq=1354715170 id=t0016-83ed08-init1-1 result=applied state=OFF
+04:24.218	ID:4	[ACTUATOR] seq=1354718815 id=01b6eb5acc2b494aaceeff6f9bccd120 result=applied state=ON
+04:25.371	ID:5	[ACTUATOR] seq=1354719948 id=t0017-f3d823-init1-2 result=applied state=OFF
+04:25.404	ID:4	[ACTUATOR] seq=1354719948 id=t0017-f3d823-init1-1 result=applied state=OFF
+04:28.279	ID:4	[ACTUATOR] seq=1354722866 id=77edc77342c346b6944398398c85ce06 result=applied state=ON
+04:28.311	ID:5	[ACTUATOR] seq=1354722866 id=8d18d4b06d7f431982ad2a0a14438a15 result=applied state=ON
+04:29.059	ID:1	# [1024 bytes, no line ending]: dDN>G c626289...
+04:29.779	ID:4	[ACTUATOR] seq=1354724388 id=t0018-5d312c-init1-1 result=applied state=OFF
+04:35.138	ID:4	[ACTUATOR] seq=1354729736 id=t0019-aac07e-init1-1 result=applied state=OFF
+04:37.968	ID:4	[ACTUATOR] seq=1354732580 id=0c0589235e1d4b70ab4bd5126745ddd9 result=applied state=ON
+04:39.528	ID:5	[ACTUATOR] seq=1354734114 id=t0020-408074-init1-2 result=applied state=OFF
+04:39.544	ID:4	[ACTUATOR] seq=1354734114 id=t0020-408074-init1-1 result=applied state=OFF
+04:41.309	ID:5	[ACTUATOR] seq=1354735914 id=2e2649eb94e04a0fa5c97bbd8173f7a5 result=applied state=ON
+04:41.323	ID:1	# [1024 bytes, no line ending]: 3QMTE ...
+04:42.421	ID:4	[ACTUATOR] seq=1354737014 id=afd5d3e46c2f49c3945a3239700dbe71 result=applied state=ON
+04:43.935	ID:4	[ACTUATOR] seq=1354738541 id=t0021-db9143-init1-1 result=applied state=OFF
+04:47.077	ID:4	[ACTUATOR] seq=1354741692 id=cbdd5c2a93fa4e479c26797aa20d7452 result=applied state=ON
+04:51.217	ID:4	[ACTUATOR] seq=1354743229 id=t0022-433f84-init1-1 result=applied state=OFF
+04:51.262	ID:5	[ACTUATOR] seq=1354743229 id=t0022-433f84-init1-2 result=applied state=OFF
+04:54.122	ID:5	[ACTUATOR] seq=1354748727 id=91c3da4afa1d465ab5b4fd419da81ec2 result=applied state=ON
+04:54.149	ID:1	6FdDEO 2e2649eb94e04a0fa5c97bbd8173f7a5,ON`6?t36dDmh(g afd5d3e46c2f49c3945a3239700dbe71,ON`?t3$"TEQ ON`?t3g&TE ON`?t36TE8| OFF`+?t3+|dD\ t0021-db9143-init1-1,OFF`6?t36dDQzA cbdd5c2a93fa4e479c26797aa20d7452,ON`?t3aTEd ON`?t3TEJt ON`?t3TEF OFF`+?t3+dDC5K t0022-433f84-init1-1,OFF`+?t3+tdDAO t0022-433f84-init1-2,OFF`6?t368ndD
+04:54.156	ID:4	[ACTUATOR] seq=1354748727 id=09f0e5f4adbe474ba5bc80a73c749b33 result=applied state=ON
+04:55.028	ID:1	C 91c3da4afa1d465ab5b4fd419da81ec2,ON`6?t36IdDX:W 09f0e5f4adbe474ba5bc80a73c749b33,ON`?t3,YTE ON`?t3=TElHT ON`?t3~TE
+04:57.824	ID:5	[ACTUATOR] seq=1354750249 id=t0023-97cf80-init1-2 result=applied state=OFF
+04:58.106	ID:4	[ACTUATOR] seq=1354750249 id=t0023-97cf80-init1-1 result=applied state=OFF
+04:58.120	ID:1	 OFF`+?t3+dDV t0023-97cf80-init1-2,OFF`+?t3+jdDWG
+04:59.545	ID:5	[ACTUATOR] seq=1354754163 id=96278a37da634131bedb7548919e54f7 result=applied state=ON
+05:00.952	ID:4	[ACTUATOR] seq=1354755563 id=46a3aa78d84c46b19e7ac1c486440f69 result=applied state=ON
+05:02.482	ID:4	[ACTUATOR] seq=1354757105 id=t0024-c7c0a9-init1-1 result=applied state=OFF
+05:05.639	ID:4	[ACTUATOR] seq=1354760235 id=603bf7f66e0749b38dc0b0fc7fd94129 result=applied state=ON
+05:06.403	ID:1	 t0023-97cf80-init1-1,OFF`6?t367RdDuXH 96278a37da634131bedb7548919e54f7,ON`6?t36JdDUvP9 46a3aa78d84c46b19e7ac1c486440f69,ON`?t3[TE(U k ON`?t3TEp ON`?t3'TE.}	 OFF`+?t3+]dDr& t0024-c7c0a9-init1-1,OFF`6?t366dDeq@= 603bf7f66e0749b38dc0b0fc7fd94129,ON`?t3UTE
+05:07.121	ID:4	[ACTUATOR] seq=1354761733 id=t0025-fb84cf-init1-1 result=applied state=OFF
+05:09.967	ID:4	[ACTUATOR] seq=1354764574 id=64eac028ef0a429692ad6f91f3978887 result=applied state=ON
+05:11.482	ID:4	[ACTUATOR] seq=1354766113 id=t0026-243071-init1-1 result=applied state=OFF
+05:11.496	ID:1	S ON`?t3FTE+ ON`?t3yTE OFF`+?t3z+IdD/e%B t0025-fb84cf-init1-1,OFF`6?t36dDX 64eac028ef0a429692ad6f91f3978887,ON`?t3!aTE ON`?t3TEd ON`?t3TEP- OFF`+?t3f+'SdD
+05:13.734	ID:4	[ACTUATOR] seq=1354768351 id=91210ff349bd4c98a9266cc6f6fb5c3b result=applied state=ON
+05:15.841	ID:4	[ACTUATOR] seq=1354770469 id=t0027-80a4c1-init1-1 result=applied state=OFF
+05:18.703	ID:4	[ACTUATOR] seq=1354773300 id=235670c3448447b6a8eda824009573dc result=applied state=ON
+05:20.215	ID:5	[ACTUATOR] seq=1354774833 id=t0028-0c3ebd-init1-2 result=applied state=OFF
+05:20.248	ID:4	[ACTUATOR] seq=1354774833 id=t0028-0c3ebd-init1-1 result=applied state=OFF
+05:23.109	ID:4	[ACTUATOR] seq=1354777716 id=3a200553c29340efbfe8234dc85b513c result=applied state=ON
+05:23.153	ID:5	[ACTUATOR] seq=1354777716 id=061f25365041439493ec4718dc672d19 result=applied state=ON
+05:23.168	ID:1	# [1024 bytes, no line ending]:  t0026-243071-i...
+05:25.623	ID:4	[ACTUATOR] seq=1354780240 id=t0029-6f0169-init1-1 result=applied state=OFF
+05:25.653	ID:5	[ACTUATOR] seq=1354780240 id=t0029-6f0169-init1-2 result=applied state=OFF
+05:28.484	ID:4	[ACTUATOR] seq=1354783119 id=de960c2e4bb941389f9702ce70f8dbb1 result=applied state=ON
+05:28.731	ID:5	[ACTUATOR] seq=1354783358 id=68077eb7b7ee4a71aac38ea7532df8a7 result=applied state=ON
+05:31.028	ID:4	[ACTUATOR] seq=1354785653 id=t0030-e45ebc-init1-1 result=applied state=OFF
+05:33.858	ID:4	[ACTUATOR] seq=1354788493 id=1ec02a76f6e149e3b015199cf61957bd result=applied state=ON
+05:34.358	ID:4	[ACTUATOR] seq=1354788993 id=0f5ea7fed95040b2ad397944d9f1eabf result=applied state=OFF
+05:34.373	ID:1	# [1024 bytes, no line ending]:  061f25365041439493...
+05:35.496	ID:5	[ACTUATOR] seq=1354790125 id=t0031-f76128-init1-2 result=applied state=OFF
+05:35.513	ID:4	[ACTUATOR] seq=1354790125 id=t0031-f76128-init1-1 result=applied state=OFF
+05:38.377	ID:1	B 0f5ea7fed95040b2ad397944d9f1eabf,OFF`?t3TE7< OFF`?t3TE/O ON`?t3jTEp OFF`+?t3+dD^I: t0031-f76128-init1-2,OFF`+?t3h+rdDDV t0031-f76128-init1-1,OFFslip-bridge: Destination off-link but no route src=1:aaaa::212:7404:4 dst=404:d3c9:1633:49:648b:4403:aca7:b188
+05:40.418	ID:5	[ACTUATOR] seq=1354793000 id=387e0d8b284c44e4a9caef5b9aa39b61 result=applied state=ON
+05:41.343	ID:4	[ACTUATOR] seq=1354793001 id=fde0d0501f064a53ba1ee9c28c1b198a result=applied state=ON
+05:42.466	ID:4	[ACTUATOR] seq=1354797108 id=t0032-207d94-init1-1 result=applied state=OFF
+05:45.295	ID:4	[ACTUATOR] seq=1354799941 id=8eecc509616749ee95e12b1903803711 result=applied state=ON
+05:45.796	ID:4	[ACTUATOR] seq=1354800441 id=b0de3aaff5864e6682f6fe3ea05644cf result=applied state=OFF
+05:46.933	ID:5	[ACTUATOR] seq=1354801568 id=t0033-42b92f-init1-2 result=applied state=OFF
+05:46.975	ID:4	[ACTUATOR] seq=1354801568 id=t0033-42b92f-init1-1 result=applied state=OFF
+05:46.991	ID:1	# [1024 bytes, no line ending]: `6?...
+05:50.139	ID:5	[ACTUATOR] seq=1354804761 id=6442c58b89854f54892baaa30f95bdb8 result=applied state=ON
+05:50.171	ID:4	[ACTUATOR] seq=1354804761 id=e419007424a145a4abbbd37ac28f0caa result=applied state=ON
+05:51.609	ID:1	nit1-1,OFF`6?t36dD>xZv1 6442c58b89854f54892baaa30f95bdb8,ON`6?t36PdD& e419007424a145a4abbbd37ac28f0caa,ON`?t3\vTE; ON`?t38@TE ON`?t3[TE^ OFFslip-bridge: Destination off-link but no route src=aaaa::1 dst=aaaa:b:b08:970e:b861:6374:7561:746f
+05:53.666	ID:5	[ACTUATOR] seq=1354806260 id=t0034-35f35f-init1-2 result=applied state=OFF
+05:53.919	ID:4	[ACTUATOR] seq=1354806260 id=t0034-35f35f-init1-1 result=applied state=OFF
+05:59.327	ID:4	[ACTUATOR] seq=1354811410 id=ab2df53337e5448fb2b28df9f50c4f7a result=applied state=ON
+05:59.496	ID:5	[ACTUATOR] seq=1354811410 id=6cc477a59cb84d7d8c216de0c5860330 result=applied state=ON
+06:00.638	ID:4	[ACTUATOR] seq=1354815308 id=t0035-853749-init1-1 result=applied state=OFF
+06:00.653	ID:5	[ACTUATOR] seq=1354815309 id=t0035-853749-init1-2 result=applied state=OFF
+06:03.810	ID:5	[ACTUATOR] seq=1354818482 id=efa575dea636473aa1536caa759a8ce2 result=applied state=ON
+06:03.828	ID:4	[ACTUATOR] seq=1354818482 id=891342c812d54956bfaba446a902f098 result=applied state=ON
+06:04.651	ID:1	# [1024 bytes, no line ending]: `+?...
+06:04.652	ID:1	3TEY
+06:05.340	ID:4	[ACTUATOR] seq=1354820009 id=t0036-46b8bd-init1-1 result=applied state=OFF
+06:08.187	ID:4	[ACTUATOR] seq=1354822857 id=0ddc2393335b4d59812699d59850bdbe result=applied state=ON
+06:08.201	ID:1	Z" ON`?t37TET OFF`+?t3+dDq t0036-46b8bd-init1-1,OFF`6?t36@dD
+06:09.731	ID:4	[ACTUATOR] seq=1354824401 id=t0037-4b1834-init1-1 result=applied state=OFF
+06:09.762	ID:5	[ACTUATOR] seq=1354824401 id=t0037-4b1834-init1-2 result=applied state=OFF
+06:12.013	ID:5	[ACTUATOR] seq=1354826673 id=b6672985d519476e89400e6668b20c7d result=applied state=ON
+06:12.608	ID:4	[ACTUATOR] seq=1354827273 id=4ec9c7be4f2045dbac34cb6f07c6446e result=applied state=ON
+06:14.123	ID:4	[ACTUATOR] seq=1354828809 id=t0038-65c27c-init1-1 result=applied state=OFF
+06:17.869	ID:1	# [1024 bytes, no line ending]: d 0ddc2393335...
+06:18.482	ID:4	[ACTUATOR] seq=1354833157 id=t0039-55c31f-init1-1 result=applied state=OFF
+06:23.873	ID:4	[ACTUATOR] seq=1354838548 id=t0040-f9b120-init1-1 result=applied state=OFF
+06:23.918	ID:5	[ACTUATOR] seq=1354838548 id=t0040-f9b120-init1-2 result=applied state=OFF
+06:25.341	ID:5	[ACTUATOR] seq=1354840035 id=fb28816450714874822ded6d7620ddf9 result=applied state=ON
+06:27.046	ID:4	[ACTUATOR] seq=1354841735 id=ba982d2d34c6435d974f7681dda6c44f result=applied state=ON
+06:28.592	ID:4	[ACTUATOR] seq=1354843272 id=t0041-1c8a3c-init1-1 result=applied state=OFF
+06:31.421	ID:4	[ACTUATOR] seq=1354846113 id=538ac53fd3bf411db58742d976d3d15d result=applied state=ON
+06:31.435	ID:1	# [1024 bytes, no line ending]: t...
+06:32.965	ID:5	[ACTUATOR] seq=1354847627 id=t0042-b8755f-init1-2 result=applied state=OFF
+06:33.012	ID:4	[ACTUATOR] seq=1354847627 id=t0042-b8755f-init1-1 result=applied state=OFF
+06:35.889	ID:4	[ACTUATOR] seq=1354850528 id=d34b80add38f4e6db2f240b956843b35 result=applied state=ON
+06:35.935	ID:5	[ACTUATOR] seq=1354850528 id=36119bc376034332aa840c9f5d635d59 result=applied state=ON
+06:37.388	ID:4	[ACTUATOR] seq=1354852068 id=t0043-83bbe5-init1-1 result=applied state=OFF
+06:38.843	ID:4	[ACTUATOR] seq=1354853510 id=b1c71b199f0c44f39ed934f2f5770ccd result=applied state=ON
+06:38.858	ID:1	6tdD. 538ac53fd3bf411db58742d976d3d15d,ON`?t3W`TEb ON`?t3<TEk ON`?t3s/TE+ OFF`+?t3A+/dD+AG t0042-b8755f-init1-2,OFF`+?t3+2FdD!F	 t0042-b8755f-init1-1,OFF`6?t36*dD@2 d34b80add38f4e6db2f240b956843b35,ON`6?t3\6mdD]K 36119bc376034332aa840c9f5d635d59,ON`?t3TEL-q ON`?t36TE ON`?t3TE. OFF`+?t3c+4dDF@ t0043-83bbe5-init1-1,OFF`6?t36QpdDIY
+06:42.076	ID:4	[ACTUATOR] seq=1354856756 id=t0044-84a988-init1-1 result=applied state=OFF
+06:44.936	ID:4	[ACTUATOR] seq=1354859599 id=019f32db4a8e4b3bbcc331afd10a13f4 result=applied state=ON

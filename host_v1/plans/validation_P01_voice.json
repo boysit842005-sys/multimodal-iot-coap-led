@@ -1,0 +1,104 @@
+{
+  "participant": "P01",
+  "modality": "voice",
+  "split": "validation",
+  "seed": 262,
+  "trials": [
+    {
+      "trial_id": "validation-P01-voice-0001",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-voice-0002",
+      "expected": "C1"
+    },
+    {
+      "trial_id": "validation-P01-voice-0003",
+      "expected": "C2"
+    },
+    {
+      "trial_id": "validation-P01-voice-0004",
+      "expected": "C6"
+    },
+    {
+      "trial_id": "validation-P01-voice-0005",
+      "expected": "C5"
+    },
+    {
+      "trial_id": "validation-P01-voice-0006",
+      "expected": "C3"
+    },
+    {
+      "trial_id": "validation-P01-voice-0007",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-voice-0008",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-voice-0009",
+      "expected": "C1"
+    },
+    {
+      "trial_id": "validation-P01-voice-0010",
+      "expected": "C2"
+    },
+    {
+      "trial_id": "validation-P01-voice-0011",
+      "expected": "C1"
+    },
+    {
+      "trial_id": "validation-P01-voice-0012",
+      "expected": "C2"
+    },
+    {
+      "trial_id": "validation-P01-voice-0013",
+      "expected": "C4"
+    },
+    {
+      "trial_id": "validation-P01-voice-0014",
+      "expected": "C4"
+    },
+    {
+      "trial_id": "validation-P01-voice-0015",
+      "expected": "C3"
+    },
+    {
+      "trial_id": "validation-P01-voice-0016",
+      "expected": "C6"
+    },
+    {
+      "trial_id": "validation-P01-voice-0017",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-voice-0018",
+      "expected": "C4"
+    },
+    {
+      "trial_id": "validation-P01-voice-0019",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-voice-0020",
+      "expected": "C5"
+    },
+    {
+      "trial_id": "validation-P01-voice-0021",
+      "expected": "C5"
+    },
+    {
+      "trial_id": "validation-P01-voice-0022",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-voice-0023",
+      "expected": "C6"
+    },
+    {
+      "trial_id": "validation-P01-voice-0024",
+      "expected": "C3"
+    }
+  ]
+}

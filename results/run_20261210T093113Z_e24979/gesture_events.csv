@@ -1,0 +1,3 @@
+command_id,source,gesture,device_id,action,confidence,capture_monotonic_ms,recognized_monotonic_ms,confirmed_monotonic_ms,frame_to_callback_ms,stable_hold_ms,utc
+gesture-20261210T093113Z_e24979-0001,gesture,Thumb_Up,1,ON,0.7418,1071314,1071329.08,1071347.267,15.08,304,2026-12-10T09:31:34.526729+00:00
+gesture-20261210T093113Z_e24979-0002,gesture,Victory,2,ON,0.8617,1079891,1079916.429,1079923.452,25.429,305,2026-12-10T09:31:43.102917+00:00

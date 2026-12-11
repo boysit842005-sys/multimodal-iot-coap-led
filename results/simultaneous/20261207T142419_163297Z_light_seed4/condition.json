@@ -1,0 +1,103 @@
+{
+  "kind": "simultaneous",
+  "condition": "light",
+  "seed": 4,
+  "run_id": "20261207T142419_163297Z_light_seed4",
+  "local_only": false,
+  "arguments": {
+    "condition": "light",
+    "seed": 4,
+    "gateway_url": "http://192.168.91.134:8000",
+    "policies": [
+      "fcfs",
+      "fusion",
+      "priority"
+    ],
+    "kinds": [
+      "conflict",
+      "agree",
+      "cross"
+    ],
+    "dt_ms": [
+      -300,
+      0,
+      300,
+      800,
+      1400
+    ],
+    "repeats": 1,
+    "devices": [
+      1
+    ],
+    "voice_conf": 0.95,
+    "voice_sqi": 1.0,
+    "gesture_conf": 0.9,
+    "speech_ms": 1000,
+    "endpoint_ms": 700,
+    "gesture_hold_ms": 300,
+    "hold_keep_ms": 600,
+    "preroll_ms": 1000,
+    "settle_ms": 300,
+    "gap_ms": 500,
+    "load_pps": 0.0,
+    "local_only": false,
+    "out": "D:\\han1\\BTL_IOT\\send\\send\\results\\simultaneous",
+    "main_args": []
+  },
+  "main_arguments": {
+    "modality": "both",
+    "policy": "priority",
+    "priority_source": "gesture",
+    "voice_activity_floor": 0.003,
+    "voice_activity_noise_ratio": 2.0,
+    "no_denoise": false,
+    "demo": false,
+    "device": null,
+    "camera": 0,
+    "conflict_margin_logodds": 0.6,
+    "window_ms": 300,
+    "refractory_ms": 500,
+    "accept_threshold": 0.75,
+    "reject_threshold": 0.6,
+    "voice_latency_ms": 700,
+    "gesture_latency_ms": 300,
+    "voice_lateness_ms": 4000,
+    "gesture_lateness_ms": 450,
+    "held_ttl_ms": 450,
+    "max_confidence": 0.99,
+    "priority_fallback": false,
+    "results_dir": "D:\\han1\\BTL_IOT\\send\\send\\results",
+    "gateway_url": "http://192.168.91.134:8000",
+    "gateway_devices": [
+      1,
+      2,
+      3
+    ],
+    "gateway_timeout": 15.0,
+    "command_max_age_ms": 1500.0,
+    "no_coalesce": false,
+    "no_state_sync": false,
+    "local_only": false
+  },
+  "health": {
+    "status": "running",
+    "devices": {
+      "1": "aaaa::212:7404:4:404",
+      "2": "aaaa::212:7405:5:505",
+      "3": "aaaa::212:7406:6:606"
+    },
+    "mode": "coap",
+    "coap_timeout_s": 10.0,
+    "command_id_echo": true,
+    "max_command_id_length": 40,
+    "protocol": 3,
+    "coap_retransmissions_within_timeout": [
+      2,
+      2
+    ],
+    "max_seq": 4294967295
+  },
+  "trials": 45,
+  "utc": "2026-12-07T14:24:19.164934+00:00",
+  "note": "Camera/microphone simulated with real recognizer timing; arbiter, gateway and network are real. Host and VM/Cooja clocks are never subtracted."
+}

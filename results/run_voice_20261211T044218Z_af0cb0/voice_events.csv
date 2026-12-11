@@ -1,0 +1,1 @@
+command_id,source,text,device_id,action,confidence,decision,audio_callback_monotonic_ms,recognized_monotonic_ms,decode_ms,utc,audio_activity_blocks,activity_threshold,activity_noise_rms,sqi,speech_start_monotonic_ms,utterance_start_monotonic_ms,speech_end_monotonic_ms,endpoint_delay_ms

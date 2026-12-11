@@ -1,0 +1,365 @@
+{
+  "analysis_version": "v3-1",
+  "valid_trials": 34,
+  "invalid_trials_excluded": 0,
+  "latency_linkage": {
+    "origin_input_ids": 17,
+    "input_ids": 0,
+    "reconstructed_group_opening": 0,
+    "unresolved": 0
+  },
+  "input_events_outside_valid_trial_windows": 0,
+  "recognition": {
+    "command_trials": 30,
+    "command_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "none_trials": 4,
+    "matrix": {
+      "C1": {
+        "C1": 5,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C2": {
+        "C1": 0,
+        "C2": 5,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C3": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 5,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C4": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 5,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C5": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 5,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C6": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 5,
+        "NONE": 0
+      },
+      "NONE": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 4
+      }
+    },
+    "per_class": [
+      {
+        "label": "C1",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C2",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C3",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C4",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C5",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C6",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ]
+  },
+  "post_arbitration": {
+    "command_trials": 30,
+    "command_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "none_trials": 4,
+    "matrix": {
+      "C1": {
+        "C1": 5,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C2": {
+        "C1": 0,
+        "C2": 5,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C3": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 5,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C4": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 5,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C5": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 5,
+        "C6": 0,
+        "NONE": 0
+      },
+      "C6": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 5,
+        "NONE": 0
+      },
+      "NONE": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "NONE": 4
+      }
+    },
+    "per_class": [
+      {
+        "label": "C1",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C2",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C3",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C4",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C5",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "C6",
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ]
+  },
+  "false_activation": {
+    "observation_minutes": 0.294,
+    "emitted_events": 0,
+    "accepted_commands": 0,
+    "accepted_per_minute": 0.0
+  },
+  "execution": {
+    "sent": 17,
+    "confirmed": 17,
+    "success_rate": 1.0,
+    "stale": 0,
+    "unknown": 0,
+    "node_rejected": 0,
+    "gateway_rejected": 0,
+    "superseded": 0,
+    "expired_before_send": 0,
+    "missing_results": 0,
+    "no_ops": 13,
+    "total_coap_retransmissions": 0,
+    "mean_coap_retransmissions": 0.0
+  },
+  "latency": {
+    "recognition_stage": {
+      "n": 30,
+      "mean_ms": 819.191,
+      "std_ms": 90.242,
+      "median_ms": 805.954,
+      "p95_ms": 909.687
+    },
+    "action_start_to_emit": {
+      "n": 30,
+      "mean_ms": 1652.494,
+      "std_ms": 93.791,
+      "median_ms": 1704.325,
+      "p95_ms": 1762.338
+    },
+    "arbitration_wait": {
+      "n": 30,
+      "mean_ms": 0.296,
+      "std_ms": 0.379,
+      "median_ms": 0.17,
+      "p95_ms": 1.157
+    },
+    "queue_wait": {
+      "n": 17,
+      "mean_ms": 0.119,
+      "std_ms": 0.06,
+      "median_ms": 0.096,
+      "p95_ms": 0.264
+    },
+    "http_send_to_completion": {
+      "n": 17,
+      "mean_ms": 96.363,
+      "std_ms": 12.308,
+      "median_ms": 96.859,
+      "p95_ms": 114.611
+    },
+    "gateway_coap_rtt": {
+      "n": 17,
+      "mean_ms": 69.218,
+      "std_ms": 6.726,
+      "median_ms": 68.7,
+      "p95_ms": 80.02
+    },
+    "recognizer_emit_to_ack": {
+      "n": 17,
+      "mean_ms": 97.169,
+      "std_ms": 12.147,
+      "median_ms": 97.63,
+      "p95_ms": 115.242
+    },
+    "cue_to_ack_including_human_reaction": {
+      "n": 17,
+      "mean_ms": 2138.494,
+      "std_ms": 96.654,
+      "median_ms": 2189.149,
+      "p95_ms": 2233.577
+    }
+  },
+  "limits": [
+    "Recognition stage: dwell+callback for gesture; endpoint_delay_ms for voice (full utterance span in action_start_to_emit).",
+    "Emission latency starts at the earliest linked input, never at a held-state heartbeat.",
+    "NONE predictions on true commands count as misses (FN) in command accuracy and Macro-F1.",
+    "Latency percentiles cover confirmed commands only; stale/unknown/superseded are counted separately.",
+    "Host and VM intervals use their own monotonic clocks; absolute timestamps are never subtracted across machines.",
+    "No-op ACCEPT is not counted as a transmitted or executed network command."
+  ]
+}

@@ -1,0 +1,32 @@
+﻿# Môi trường ảo Python (577 MB - KHÔNG đẩy lên GitHub)
+.venv/
+.venv313/
+venv/
+env/
+
+# Cache Python & kiểm thử
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+
+# File biên dịch Contiki / Cooja tạm
+*.sky
+*.native
+*.o
+*.elf
+*.co
+*.a
+*.d
+obj_sky/
+COOJA.log
+COOJA.testlog
+
+# File hệ thống / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# (Tuỳ chọn) Bỏ dấu # ở dòng dưới nếu muốn repo siêu nhẹ (~19 MB)
+# và để người dùng tự tải model theo README.md thay vì đẩy sẵn (~76 MB):
+# host_v1/models/

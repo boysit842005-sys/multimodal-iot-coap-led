@@ -1,0 +1,377 @@
+{
+  "utc": "2026-12-01T07:33:53.887505+00:00",
+  "gateway_url": "http://192.168.1.37:8000",
+  "total_cases": 15,
+  "passed": 15,
+  "failed": 0,
+  "all_passed": true,
+  "mean_coap_rtt_ms": 62.84,
+  "cases": [
+    {
+      "case_id": "TC01",
+      "title": "Gateway /health & protocol v3 check",
+      "passed": true,
+      "summary": "HTTP 200, protocol=3, devices=3",
+      "cooja_watch": "Gateway terminal nhan GET /health -> 200 OK",
+      "decisions": 0,
+      "commands_sent": 0,
+      "commands_executed": 0,
+      "final_states": {},
+      "coap_rtts_ms": [],
+      "details": {
+        "health": {
+          "mode": "coap",
+          "max_command_id_length": 40,
+          "coap_timeout_s": 10.0,
+          "protocol": 3,
+          "coap_retransmissions_within_timeout": [
+            2,
+            2
+          ],
+          "max_seq": 4294967295,
+          "devices": {
+            "1": "aaaa::212:7404:4:404",
+            "2": "aaaa::212:7405:5:505",
+            "3": "aaaa::212:7406:6:606"
+          },
+          "status": "running",
+          "command_id_echo": true
+        }
+      }
+    },
+    {
+      "case_id": "TC02",
+      "title": "Reset 3 den ve OFF & doc trang thai bang CoAP GET",
+      "passed": true,
+      "summary": "All 3 LEDs verified OFF via CoAP GET",
+      "cooja_watch": "Ca 3 den do (Mote 4, 5, 6) tat OFF cung luc",
+      "decisions": 0,
+      "commands_sent": 0,
+      "commands_executed": 0,
+      "final_states": {
+        "1": "OFF",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [],
+      "details": {}
+    },
+    {
+      "case_id": "TC03",
+      "title": "Don phuong thuc Gesture: du 6 cu chi (Mote 4, 5, 6 ON -> OFF)",
+      "passed": true,
+      "summary": "6/6 gestures executed (6/6 confirmed)",
+      "cooja_watch": "Den do sang lan luot Mote 4 ON->OFF, Mote 5 ON->OFF, Mote 6 ON->OFF",
+      "decisions": 6,
+      "commands_sent": 6,
+      "commands_executed": 6,
+      "final_states": {
+        "1": "OFF",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        57.3,
+        57.1,
+        63.4,
+        62.5,
+        56.5,
+        64.2
+      ],
+      "details": {
+        "steps": [
+          "Thumb_Up->M4:ON",
+          "Thumb_Down->M4:OFF",
+          "Victory->M5:ON",
+          "Closed_Fist->M5:OFF",
+          "Pointing_Up->M6:ON",
+          "Open_Palm->M6:OFF"
+        ]
+      }
+    },
+    {
+      "case_id": "TC04",
+      "title": "Don phuong thuc Voice: du 6 cau lenh (Mote 4, 5, 6 ON -> OFF)",
+      "passed": true,
+      "summary": "6/6 voice commands executed (6/6 confirmed)",
+      "cooja_watch": "Den do sang lan luot Mote 4 ON->OFF, Mote 5 ON->OFF, Mote 6 ON->OFF",
+      "decisions": 6,
+      "commands_sent": 6,
+      "commands_executed": 6,
+      "final_states": {
+        "1": "OFF",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        56.1,
+        61.9,
+        64.2,
+        57.6,
+        53.5,
+        61.5
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC05",
+      "title": "Chong gui goi thua (no_op khi den da o dung trang thai)",
+      "passed": true,
+      "summary": "no_op=True, sent=0 (expected 0)",
+      "cooja_watch": "Mote 4 bat ON truoc; lenh ON thu 2 KHONG sinh [ACTUATOR] moi tren Cooja",
+      "decisions": 1,
+      "commands_sent": 0,
+      "commands_executed": 0,
+      "final_states": {
+        "1": "ON",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [],
+      "details": {}
+    },
+    {
+      "case_id": "TC06",
+      "title": "Loai bo tin hieu yeu & SQI nhieu (REJECT / AMBIGUOUS)",
+      "passed": true,
+      "summary": "outcomes=['weak_conf:REJECT', 'noisy_sqi:REJECT', 'mid_conf:AMBIGUOUS'], packets_sent=0, Mote4=ON",
+      "cooja_watch": "Mote 4 giu nguyen ON; KHONG co goi CoAP nao gui ra Cooja",
+      "decisions": 3,
+      "commands_sent": 0,
+      "commands_executed": 0,
+      "final_states": {
+        "1": "ON",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [],
+      "details": {}
+    },
+    {
+      "case_id": "TC07",
+      "title": "Giu tay lau + nhap nhay diem (flicker) khong bo phieu lai lan 2",
+      "passed": true,
+      "summary": "decisions=[('ACCEPT', 'OFF', False), ('ACCEPT', 'ON', False)], executed=2, final Mote4=ON",
+      "cooja_watch": "Mote 4 dang ON -> tat OFF (cu chi), du van giu tay (+flicker) noi ON -> Mote 4 bat ON lai",
+      "decisions": 2,
+      "commands_sent": 2,
+      "commands_executed": 2,
+      "final_states": {
+        "1": "ON",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        58.2,
+        53.7
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC08",
+      "title": "Dong thuan Voice ON + Gesture ON (dt=0ms -> 1 quyet dinh, 1 goi CoAP)",
+      "passed": true,
+      "summary": "1 decision from 2 inputs, conf=0.9942, sent=1, Mote5=ON",
+      "cooja_watch": "Mote 5 dang OFF -> bat ON bang DUNG 1 goi [ACTUATOR], confidence tang ~0.999",
+      "decisions": 1,
+      "commands_sent": 1,
+      "commands_executed": 1,
+      "final_states": {
+        "1": "OFF",
+        "2": "ON",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        64.8
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC09",
+      "title": "Xung dot duoi --policy priority (Voice ON vs Gesture OFF -> Cu chi thang)",
+      "passed": true,
+      "summary": "reason=priority_gesture, sent=1, Mote4=OFF",
+      "cooja_watch": "Mote 4 dang ON -> tat OFF dut khoat (1 goi [ACTUATOR], 0 flapping)",
+      "decisions": 1,
+      "commands_sent": 1,
+      "commands_executed": 1,
+      "final_states": {
+        "1": "OFF",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        56.2
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC10",
+      "title": "Xung dot ngang suc duoi --policy fusion (Voice ON 0.95 vs Gesture OFF 0.95 -> AMBIGUOUS)",
+      "passed": true,
+      "summary": "outcome=AMBIGUOUS (conflicting_evidence), sent=0, Mote4=OFF",
+      "cooja_watch": "Mote 4 giu nguyen OFF an toan; KHONG co goi CoAP nao gui ra Cooja",
+      "decisions": 1,
+      "commands_sent": 0,
+      "commands_executed": 0,
+      "final_states": {
+        "1": "OFF",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [],
+      "details": {}
+    },
+    {
+      "case_id": "TC11",
+      "title": "Xung dot duoi --policy fusion khi giong noi nhieu (SQI=0.10 -> Cu chi ro rang thang)",
+      "passed": true,
+      "summary": "reason=conflict_resolved, action=ON, Mote4=ON",
+      "cooja_watch": "Mote 4 dang OFF -> bat ON (conflict_resolved nho SQI)",
+      "decisions": 1,
+      "commands_sent": 1,
+      "commands_executed": 1,
+      "final_states": {
+        "1": "ON",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        64.2
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC12",
+      "title": "Baseline --policy fcfs khi xung dot (Khong phan xu -> gay nhap nhay FLAPPING)",
+      "passed": true,
+      "summary": "FCFS actions=['OFF', 'ON'] (FLAPPING confirmed!), sent=2, Mote4=ON",
+      "cooja_watch": "CHU Y MOTE 4: dang ON -> TAT OFF roi ~0.8s sau BAT ON tro lai (2 goi CoAP, 2 lan dao den!)",
+      "decisions": 2,
+      "commands_sent": 2,
+      "commands_executed": 2,
+      "final_states": {
+        "1": "ON",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [
+        59.4,
+        59.5
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC13",
+      "title": "Doc lap da thiet bi: bat song song ca 3 den Mote 4, 5, 6 cung luc",
+      "passed": true,
+      "summary": "executed=3/3, LEDs={1: 'ON', 2: 'ON', 3: 'ON'}",
+      "cooja_watch": "Ca 3 den do (Mote 4, 5, 6) dang OFF -> bat sang ON gan nhu dong thoi",
+      "decisions": 3,
+      "commands_sent": 3,
+      "commands_executed": 3,
+      "final_states": {
+        "1": "ON",
+        "2": "ON",
+        "3": "ON"
+      },
+      "coap_rtts_ms": [
+        101.4,
+        85.0,
+        64.3
+      ],
+      "details": {}
+    },
+    {
+      "case_id": "TC14",
+      "title": "Giao thuc v3: ID 32 ky tu, cache trung ID, xung dot 409, va lenh cu 4.12 stale",
+      "passed": true,
+      "summary": "32B=True, dup=True, 409=True, stale4.12=True, Mote5=OFF",
+      "cooja_watch": "Mote 5 tat OFF (ID 32 ky tu); Mote output in [ACTUATOR] ... result=stale state=OFF, den 5 KHONG bi bat lai",
+      "decisions": 4,
+      "commands_sent": 2,
+      "commands_executed": 1,
+      "final_states": {
+        "1": "ON",
+        "2": "OFF",
+        "3": "ON"
+      },
+      "coap_rtts_ms": [
+        62.9
+      ],
+      "details": {
+        "p1": {
+          "command_id_verified": true,
+          "state": "OFF",
+          "node_payload": "b567f9c6418648bebeb5e68798711f8d,OFF",
+          "device_id": 2,
+          "action": "OFF",
+          "coap_code": "2.04",
+          "coap_elapsed_ms": 62.9,
+          "status": "executed",
+          "duplicate": false,
+          "seq": 814098094,
+          "node_lock_wait_ms": 0.0,
+          "command_id": "b567f9c6418648bebeb5e68798711f8d",
+          "node_command_id": "b567f9c6418648bebeb5e68798711f8d",
+          "retransmissions": 0,
+          "executed": true
+        },
+        "p2": {
+          "command_id_verified": true,
+          "state": "OFF",
+          "node_payload": "b567f9c6418648bebeb5e68798711f8d,OFF",
+          "device_id": 2,
+          "action": "OFF",
+          "coap_code": "2.04",
+          "coap_elapsed_ms": 62.9,
+          "status": "executed",
+          "duplicate": true,
+          "retransmissions": 0,
+          "node_lock_wait_ms": 0.0,
+          "command_id": "b567f9c6418648bebeb5e68798711f8d",
+          "node_command_id": "b567f9c6418648bebeb5e68798711f8d",
+          "seq": 814098094,
+          "executed": true
+        },
+        "p3": {
+          "error": "command_id reused for a different command"
+        },
+        "p4": {
+          "command_id_verified": true,
+          "state": "OFF",
+          "node_payload": "stale-038-0bf6d1,OFF",
+          "device_id": 2,
+          "action": "ON",
+          "coap_code": "4.12",
+          "coap_elapsed_ms": 57.6,
+          "status": "stale",
+          "duplicate": false,
+          "seq": 814097094,
+          "node_lock_wait_ms": 0.0,
+          "command_id": "stale-038-0bf6d1",
+          "node_command_id": "stale-038-0bf6d1",
+          "retransmissions": 0,
+          "executed": false
+        }
+      }
+    },
+    {
+      "case_id": "TC15",
+      "title": "Ket thuc: dua ca 3 den ve OFF & xac minh CoAP GET",
+      "passed": true,
+      "summary": "All 3 LEDs cleanly returned to OFF",
+      "cooja_watch": "Ca 3 den do (Mote 4, 5, 6) tat OFF sach se",
+      "decisions": 0,
+      "commands_sent": 0,
+      "commands_executed": 0,
+      "final_states": {
+        "1": "OFF",
+        "2": "OFF",
+        "3": "OFF"
+      },
+      "coap_rtts_ms": [],
+      "details": {}
+    }
+  ]
+}

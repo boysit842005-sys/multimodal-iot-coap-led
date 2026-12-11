@@ -1,0 +1,5 @@
+﻿est_radio_power_mw,node,radio_int_pct,radio_on_pct,radio_rx_pct,radio_tx_pct
+55.8452,Sky_1,0.0,85.6,1.87,2.02
+65.3552,Sky_4,0.01,100.0,3.24,0.65
+65.3572,Sky_5,0.01,100.0,3.27,0.62
+65.3579,Sky_6,0.0,100.0,3.29,0.61

@@ -1,0 +1,90 @@
+GATEWAY HEALTH: {"mode": "coap", "max_command_id_length": 40, "coap_timeout_s": 10.0, "protocol": 3, "coap_retransmissions_within_timeout": [2, 2], "max_seq": 4294967295, "devices": {"1": "aaaa::212:7404:4:404", "2": "aaaa::212:7405:5:505", "3": "aaaa::212:7406:6:606"}, "status": "running", "command_id_echo": true}
+NODE STATES: {1: 'OFF', 2: 'OFF', 3: 'OFF'}
+Arbitration policy: priority: log-odds fusion; on a voice/gesture conflict, gesture wins if its own confidence passes the thresholds
+Confidences use identity calibration and audio SQI is a heuristic: not validated probabilities.
+Log directory: D:\han1\BTL_IOT\send\send\results\experiments\gesture_P01_priority_20261201T074007_616334Z\live\arbitration_20261201T074009_581064Z_6bc0af
+Held gesture: heartbeat 150ms, TTL=450ms.
+GATEWAY http://192.168.1.37:8000; enabled devices=[1, 2, 3].
+Ctrl+C stops recognizers and cancels unsent commands; transmitted requests cannot be recalled.
+[gesture] Q/ESC: quit; P: pause. Recognized gestures go to main.py, which decides and sends.
+[gesture] Event log: D:\han1\BTL_IOT\send\send\host_v1\..\results\run_20261201T074013Z_0642a7\gesture_events.csv
+WARNING: Logging before InitGoogle() is written to STDERR
+I0000 00:00:1796110813.837026    3424 hand_gesture_recognizer_graph.cc:259] Custom gesture classifier is not defined.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000153148AB8F0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0000015314688660, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0000015313D9D1D0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=000001531F10CD70, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+W0000 00:00:1796110814.285618   22116 inference_runner_litert.cc:1433] Input tensor memory is not aligned according to LiteRt's memory alignment requirements. Reallocating memory and copying data.
+W0000 00:00:1796110814.310587   21488 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+INPUT gesture node=1 ON score=0.748 (buffered)
+DECISION ACCEPT | node=1 action=ON confidence=0.748 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=1 ON
+NETWORK sent | node=1 id=ad094bcc54ec424bafb5d4a040a85c5f
+HOLD ACTIVE node=1 ON
+NETWORK executed | node=1 seq=814489872 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.732 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.732 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=1 OFF
+NETWORK sent | node=1 id=ea3b771bc0d64d0eacd78508cd9054e0
+HOLD ACTIVE node=1 OFF
+NETWORK executed | node=1 seq=814497104 OFF | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=2 ON score=0.868 (buffered)
+DECISION ACCEPT | node=2 action=ON confidence=0.868 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=2 ON
+NETWORK sent | node=2 id=cbe2fb4e59bd400d9ee2a625dd2d0385
+HOLD ACTIVE node=2 ON
+NETWORK executed | node=2 seq=814501070 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.846 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.846 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=2 OFF
+NETWORK sent | node=2 id=b03d7171849b43e39fea7b5a50dc6bb7
+HOLD ACTIVE node=2 OFF
+NETWORK executed | node=2 seq=814504704 OFF | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=3 ON score=0.772 (buffered)
+DECISION ACCEPT | node=3 action=ON confidence=0.772 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=3 ON
+NETWORK sent | node=3 id=2176d16017fc4210b9852b2d60612fe1
+HOLD ACTIVE node=3 ON
+NETWORK executed | node=3 seq=814553230 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.740 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.740 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=3 OFF
+NETWORK sent | node=3 id=66309a712f1841519b05a6bebef90bd7
+HOLD ACTIVE node=3 OFF
+NETWORK executed | node=3 seq=814558270 OFF | ACK applied=True
+HOLD CLEARED
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=00000153148AB8F0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0000015314688660, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0000015313D9D1D0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=000001531F10CD70, name=CpuAccelerator
+
+Stopping...
+Session ended. Logs: D:\han1\BTL_IOT\send\send\results\experiments\gesture_P01_priority_20261201T074007_616334Z\live\arbitration_20261201T074009_581064Z_6bc0af

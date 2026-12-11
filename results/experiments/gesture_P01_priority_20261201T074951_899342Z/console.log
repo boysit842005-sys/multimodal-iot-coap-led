@@ -1,0 +1,237 @@
+GATEWAY HEALTH: {"mode": "coap", "max_command_id_length": 40, "coap_timeout_s": 10.0, "protocol": 3, "coap_retransmissions_within_timeout": [2, 2], "max_seq": 4294967295, "devices": {"1": "aaaa::212:7404:4:404", "2": "aaaa::212:7405:5:505", "3": "aaaa::212:7406:6:606"}, "status": "running", "command_id_echo": true}
+NODE STATES: {1: 'OFF', 2: 'OFF', 3: 'OFF'}
+Arbitration policy: priority: log-odds fusion; on a voice/gesture conflict, gesture wins if its own confidence passes the thresholds
+Confidences use identity calibration and audio SQI is a heuristic: not validated probabilities.
+Log directory: D:\han1\BTL_IOT\send\send\results\experiments\gesture_P01_priority_20261201T074951_899342Z\live\arbitration_20261201T074952_345022Z_49ea74
+Held gesture: heartbeat 150ms, TTL=450ms.
+GATEWAY http://192.168.1.37:8000; enabled devices=[1, 2, 3].
+Ctrl+C stops recognizers and cancels unsent commands; transmitted requests cannot be recalled.
+[gesture] Q/ESC: quit; P: pause. Recognized gestures go to main.py, which decides and sends.
+[gesture] Event log: D:\han1\BTL_IOT\send\send\host_v1\..\results\run_20261201T074956Z_a2956d\gesture_events.csv
+WARNING: Logging before InitGoogle() is written to STDERR
+I0000 00:00:1796111396.089181    7744 hand_gesture_recognizer_graph.cc:259] Custom gesture classifier is not defined.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000269C8B53440, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000269C8B548E0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000269C8B55600, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000269C8B56200, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+W0000 00:00:1796111396.417314    8976 inference_runner_litert.cc:1433] Input tensor memory is not aligned according to LiteRt's memory alignment requirements. Reallocating memory and copying data.
+W0000 00:00:1796111396.438930    8976 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+INPUT gesture node=1 ON score=0.732 (buffered)
+DECISION ACCEPT | node=1 action=ON confidence=0.732 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=1 ON
+NETWORK sent | node=1 id=b101cf7f6db2490f8872ca31e3e5ffb8
+HOLD ACTIVE node=1 ON
+NETWORK executed | node=1 seq=815175091 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.711 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.711 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=3 ON score=0.744 (buffered)
+DECISION ACCEPT | node=3 action=ON confidence=0.744 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=3 ON
+NETWORK sent | node=3 id=9c83e1f517794ca792062dc38db67290
+HOLD ACTIVE node=3 ON
+NETWORK executed | node=3 seq=815588692 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.709 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.709 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=3 OFF
+NETWORK sent | node=3 id=d40c3184a2664930a79eae39d14e41a3
+HOLD ACTIVE node=3 OFF
+NETWORK executed | node=3 seq=815605971 OFF | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.707 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.707 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=2 ON score=0.880 (buffered)
+DECISION ACCEPT | node=2 action=ON confidence=0.880 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=2 ON
+NETWORK sent | node=2 id=d4a653c5c596424fbcb3b6a0562eaf89
+HOLD ACTIVE node=2 ON
+NETWORK executed | node=2 seq=815659091 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=2 ON score=0.868 (buffered)
+DECISION ACCEPT | node=2 action=ON confidence=0.868 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=ON
+HOLD ACTIVE node=2 ON
+HOLD CLEARED
+INPUT gesture node=2 ON score=0.886 (buffered)
+DECISION ACCEPT | node=2 action=ON confidence=0.886 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=ON
+HOLD ACTIVE node=2 ON
+HOLD CLEARED
+INPUT gesture node=2 ON score=0.887 (buffered)
+DECISION ACCEPT | node=2 action=ON confidence=0.887 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=ON
+HOLD ACTIVE node=2 ON
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.706 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.706 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.726 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.726 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.779 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.779 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=2 OFF
+HOLD ACTIVE node=2 OFF
+NETWORK sent | node=2 id=3d997fd788884d27ad1e110d9d4795b7
+NETWORK executed | node=2 seq=815751997 OFF | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.836 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.836 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=OFF
+HOLD ACTIVE node=2 OFF
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.748 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.748 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=1 ON score=0.718 (buffered)
+DECISION ACCEPT | node=1 action=ON confidence=0.718 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=ON
+HOLD ACTIVE node=1 ON
+HOLD CLEARED
+INPUT gesture node=1 ON score=0.712 (buffered)
+DECISION ACCEPT | node=1 action=ON confidence=0.712 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=ON
+HOLD ACTIVE node=1 ON
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.739 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.739 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=3 OFF score=0.728 (buffered)
+DECISION ACCEPT | node=3 action=OFF confidence=0.728 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=3 already_in_state=OFF
+HOLD ACTIVE node=3 OFF
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.751 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.751 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=1 OFF
+NETWORK sent | node=1 id=f643fc5153654e24b2a047d9c50a661a
+HOLD ACTIVE node=1 OFF
+HOLD CLEARED
+NETWORK executed | node=1 seq=815853737 OFF | ACK applied=True
+HOLD ACTIVE node=1 OFF
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.736 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.736 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=OFF
+HOLD ACTIVE node=1 OFF
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.830 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.830 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=OFF
+HOLD ACTIVE node=2 OFF
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.899 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.899 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=OFF
+HOLD ACTIVE node=2 OFF
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.720 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.720 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=OFF
+HOLD ACTIVE node=1 OFF
+HOLD CLEARED
+INPUT gesture node=1 ON score=0.710 (buffered)
+DECISION ACCEPT | node=1 action=ON confidence=0.710 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=1 ON
+NETWORK sent | node=1 id=f8d4bc7013f24d4194bd544885527c5a
+HOLD ACTIVE node=1 ON
+HOLD CLEARED
+NETWORK executed | node=1 seq=816012675 ON | ACK applied=True
+INPUT gesture node=1 ON score=0.706 (buffered)
+DECISION ACCEPT | node=1 action=ON confidence=0.706 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=ON
+HOLD ACTIVE node=1 ON
+HOLD CLEARED
+HOLD ACTIVE node=1 ON
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.754 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.754 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=1 OFF
+NETWORK sent | node=1 id=9125efe17e834daf9d302ac9635ef67c
+HOLD ACTIVE node=1 OFF
+NETWORK executed | node=1 seq=816069639 OFF | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=3 ON score=0.716 (buffered)
+DECISION ACCEPT | node=3 action=ON confidence=0.716 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=3 ON
+NETWORK sent | node=3 id=84f04ded1f6c474384f27dc5ff35db5c
+HOLD ACTIVE node=3 ON
+NETWORK executed | node=3 seq=816098674 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.788 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.788 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=OFF
+HOLD ACTIVE node=1 OFF
+HOLD CLEARED
+INPUT gesture node=2 ON score=0.890 (buffered)
+DECISION ACCEPT | node=2 action=ON confidence=0.890 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=2 ON
+HOLD ACTIVE node=2 ON
+NETWORK sent | node=2 id=df32f9a16c4843a49587f67eb0c528dd
+NETWORK executed | node=2 seq=816149580 ON | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.861 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.861 | evidence_accepted | wait=0.0ms held=False
+ACCEPTED: eligible for actuation; see NETWORK logs for execution status.
+NETWORK queued | node=2 OFF
+NETWORK sent | node=2 id=8dfddc2bafab41e79096d73986999163
+HOLD ACTIVE node=2 OFF
+NETWORK executed | node=2 seq=816167604 OFF | ACK applied=True
+HOLD CLEARED
+INPUT gesture node=2 OFF score=0.852 (buffered)
+DECISION ACCEPT | node=2 action=OFF confidence=0.852 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=2 already_in_state=OFF
+HOLD ACTIVE node=2 OFF
+HOLD CLEARED
+INPUT gesture node=1 OFF score=0.745 (buffered)
+DECISION ACCEPT | node=1 action=OFF confidence=0.745 | evidence_accepted | wait=0.0ms held=False
+NETWORK no_op | node=1 already_in_state=OFF
+HOLD ACTIVE node=1 OFF
+HOLD CLEARED
+
+Stopping...
+Session ended. Logs: D:\han1\BTL_IOT\send\send\results\experiments\gesture_P01_priority_20261201T074951_899342Z\live\arbitration_20261201T074952_345022Z_49ea74

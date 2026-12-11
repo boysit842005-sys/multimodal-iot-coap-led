@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-08T16:23:21.479618+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "D:\\han1\\BTL_IOT\\send\\send\\host_v1\\.venv313\\Scripts\\python.exe",
+  "vm_software_user_recorded": "UNRECORDED",
+  "packages": {
+    "vosk": "0.3.45",
+    "sounddevice": "0.5.6",
+    "mediapipe": "1.2.3",
+    "opencv-contrib-python": "5.1.0.95",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "hypothesis": "6.170.26"
+  },
+  "source_sha256": {
+    "main.py": "66a3c1497401cd7541f9374003443ac3ee0b7a19af31f010ff6162bd2429d256",
+    "arbitration.py": "924e16b4564357f1ef540066f2489c8cd47521374e37610b0492b2b4abbce4e3",
+    "command_seq.py": "54f45b1d07ac9e794cd892e27c64a9b51565922263ee26abe9a1fd813ab1ca52",
+    "voice.py": "c4d6f9482b0e8c6e1df8d0c1a04a16a772c2d896594ccf75aff58056fa774b4d",
+    "gesture.py": "9731659dab6ae779eb86529a96b0edf484085d4ad5ba7a188782434203c115ea",
+    "audio_frontend.py": "d4938e2691146fce87d521fbfac9da93928403be95286ed654e9bab5b2c8959d",
+    "config.json": "84b556e1137c3c74a71b8728e9989bad407f3a33ae508d47623496cd3c3d2481",
+    "experiments/analyze.py": "643d7de68a202ce3eb227de64041c1419f15a1c17378fc1ec07eeefb0e7f1818",
+    "experiments/collect_environment.py": "e1f7eec29ae463a0a15c5f2a2907bc7576b965690ba8c0bf60503b1ec3fb7e06",
+    "experiments/common.py": "ef385ae7361798649987ab4d72f844a198a7f6be8e5f94713937dacdf66b05f8",
+    "experiments/compare_runs.py": "378a6da3ab902bc263802dba6e24ae38edc0609b768ac9e6195150e2b13ea146",
+    "experiments/concurrent_probe.py": "614e1a7b5ba4a10c64b855cebbe12c8836b957ea740d3a4337293b4e02b12d9d",
+    "experiments/generate_report.py": "105fd0283592408d390907319aa45290612c76436650f3687b65703d115732e3",
+    "experiments/import_mote_log.py": "c36b58787616f8938f85b6f479fb30bbaf2e5e47598c2456ee2f5d32a3bfbed5",
+    "experiments/live_cooja_suite.py": "067bfc16ad7d5e8ff0ba55e617104eb73d0ef5711130d40374e40e71146f873e",
+    "experiments/make_plan.py": "b0f21730efca1886a19a60abbd4b2313a6a99198fbfae4e5b09e45e3804420d8",
+    "experiments/network_probe.py": "e4461d77c220294bbe1e98ea3f352907f5505a8fe7853dabb9a1d0f23407cc0a",
+    "experiments/parse_cooja_logs.py": "3a2d46690c3495e3b2ef0cb15a84d81175baeeb4e181eee55be1fa32962c55bc",
+    "experiments/plot_results.py": "8bdc07d4e4d5c4d453ace89b9872eec5cf8fe21c18dad7b5abff85868520dc01",
+    "experiments/replay_arbitration.py": "5bb5543c1f634dcf0820c9fe57af98fc734c1ce65cb6c47a62ac6d7b97da074d",
+    "experiments/run_trials.py": "a3f05a63fe2727bc97ebae8025463e4bea917eff2bfba45d514076959238c654",
+    "experiments/simultaneous_network.py": "5dcd845b00e979c6e0ba507f8ced92027544a630f1e0903faec736d7720669ce",
+    "experiments/voice_tts_benchmark.py": "37a25865020549debebdcac24ffa62de05a7268105f23f1ed303c01771546c20"
+  }
+}

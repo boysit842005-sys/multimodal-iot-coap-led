@@ -1,0 +1,5 @@
+﻿accuracy,command_trials,false_accepted_per_minute,macro_f1,modality,none_minutes,participants,policy,recognition_median_ms,recognition_p95_ms,split,stage
+0.68,25,0.0,0.7611,gesture,0.336,1,priority,339.995,369.997,test,recognized
+0.68,25,0.0,0.7611,gesture,0.336,1,priority,339.995,369.997,test,accepted
+1.0,30,0.0,1.0,voice,0.294,1,priority,805.954,909.687,test,recognized
+1.0,30,0.0,1.0,voice,0.294,1,priority,805.954,909.687,test,accepted

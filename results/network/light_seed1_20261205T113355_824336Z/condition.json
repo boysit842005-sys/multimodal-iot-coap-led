@@ -1,0 +1,38 @@
+{
+  "arguments": {
+    "gateway_url": "http://192.168.91.134:8000",
+    "http_timeout": null,
+    "cycles": 10,
+    "interval": 0.5,
+    "mode": "sequential",
+    "condition": "light",
+    "simulation_seed": "1",
+    "mac": "nullmac",
+    "rdc": "nullrdc",
+    "check_rate": 8,
+    "topology": "1hop",
+    "load_nodes": 0,
+    "load_pps": 0.0,
+    "out": "D:\\han1\\BTL_IOT\\send\\send\\results\\network",
+    "resolved_http_timeout": 15.0
+  },
+  "health": {
+    "command_id_echo": true,
+    "status": "running",
+    "devices": {
+      "1": "aaaa::212:7404:4:404",
+      "2": "aaaa::212:7405:5:505",
+      "3": "aaaa::212:7406:6:606"
+    },
+    "coap_retransmissions_within_timeout": [
+      2,
+      2
+    ],
+    "max_command_id_length": 40,
+    "mode": "coap",
+    "max_seq": 4294967295,
+    "coap_timeout_s": 10.0,
+    "protocol": 3
+  },
+  "note": "Network load parameters are declared metadata; verify actual load with Cooja logs."
+}

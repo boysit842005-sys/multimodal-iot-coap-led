@@ -1,0 +1,5 @@
+command_id,source,text,device_id,action,confidence,decision,audio_callback_monotonic_ms,recognized_monotonic_ms,decode_ms,utc,audio_activity_blocks,activity_threshold,activity_noise_rms,sqi,speech_start_monotonic_ms,utterance_start_monotonic_ms,speech_end_monotonic_ms,endpoint_delay_ms
+,voice,[unk] [unk],,,1.0,unknown,7077922.167,7077931.207,7.176,2026-12-11T05:15:28.112737+00:00,34,0.003,0.000144,1.0,7072722.0219,7077522.1376,7077922.1674,9.04
+voice-20261211T051519Z_a17717-0001,voice,light three on,3,ON,1.0,accepted,7080322.475,7080329.662,5.353,2026-12-11T05:15:30.511131+00:00,14,0.003,0.000142,1.0,7077922.3266,7077922.3266,7079422.1516,907.511
+voice-20261211T051519Z_a17717-0002,voice,light two on,2,ON,1.0,accepted,7089522.591,7089529.088,4.614,2026-12-11T05:15:39.710554+00:00,7,0.003,0.000136,1.0,7087822.2257,7087822.2257,7088522.1127,1006.976
+voice-20261211T051519Z_a17717-0003,voice,light three off,3,OFF,1.0,accepted,7095722.115,7095728.126,4.709,2026-12-11T05:15:45.909588+00:00,12,0.003,0.000148,1.0,7092922.2277,7092922.2277,7094922.1793,805.946

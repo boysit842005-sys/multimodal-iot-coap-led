@@ -1,0 +1,178 @@
+{
+  "plan": {
+    "participant": "P01",
+    "modality": "voice",
+    "split": "test",
+    "seed": 261,
+    "trials": [
+      {
+        "trial_id": "test-P01-voice-0001",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-voice-0002",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-voice-0003",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-voice-0004",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-voice-0005",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-voice-0006",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-voice-0007",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-voice-0008",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-voice-0009",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-voice-0010",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-voice-0011",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-voice-0012",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-voice-0013",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-voice-0014",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-voice-0015",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-voice-0016",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-voice-0017",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-voice-0018",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-voice-0019",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-voice-0020",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-voice-0021",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-voice-0022",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-voice-0023",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-voice-0024",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-voice-0025",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-voice-0026",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-voice-0027",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-voice-0028",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-voice-0029",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-voice-0030",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-voice-0031",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-voice-0032",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-voice-0033",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-voice-0034",
+        "expected": "C3"
+      }
+    ]
+  },
+  "audio_source": "controlled_tts_sapi",
+  "voices": [
+    "Microsoft David Desktop",
+    "Microsoft Zira Desktop"
+  ],
+  "rates": [
+    -1,
+    0,
+    1
+  ],
+  "noise_rms": 0.0005,
+  "speech_gain": 0.35,
+  "gateway_health": {
+    "devices": {
+      "1": "aaaa::212:7404:4:404",
+      "2": "aaaa::212:7405:5:505",
+      "3": "aaaa::212:7406:6:606"
+    },
+    "protocol": 3,
+    "status": "running",
+    "command_id_echo": true,
+    "mode": "coap",
+    "max_seq": 4294967295,
+    "max_command_id_length": 40,
+    "coap_retransmissions_within_timeout": [
+      2,
+      2
+    ],
+    "coap_timeout_s": 10.0
+  },
+  "local_only": false,
+  "note": "Controlled TTS audio benchmark (Windows SAPI en-US voices + synthetic low-level room noise) processed in real time through AudioFrontend, Vosk, Arbitrator, and Cooja CoAP v3 gateway. Not a live human speaker recording."
+}

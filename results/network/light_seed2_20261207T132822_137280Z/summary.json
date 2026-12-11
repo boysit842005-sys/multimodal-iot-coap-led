@@ -1,0 +1,33 @@
+{
+  "sent": 60,
+  "confirmed": 60,
+  "delivery_rate": 1.0,
+  "outcomes": {
+    "executed": 60
+  },
+  "stale": 0,
+  "unknown": 0,
+  "rejected": 0,
+  "http_error": 0,
+  "total_retransmissions": 0,
+  "mean_retransmissions": 0.0,
+  "retransmitted_commands": 0,
+  "elapsed_s": 36.438,
+  "offered_cmd_per_s": 1.6466,
+  "goodput_cmd_per_s": 1.6466,
+  "goodput_payload_Bps": 76.568,
+  "http_rtt": {
+    "n": 60,
+    "mean_ms": 106.533,
+    "std_ms": 14.793,
+    "median_ms": 107.877,
+    "p95_ms": 127.451
+  },
+  "coap_rtt": {
+    "n": 60,
+    "mean_ms": 62.795,
+    "std_ms": 5.284,
+    "median_ms": 62.75,
+    "p95_ms": 70.27
+  }
+}

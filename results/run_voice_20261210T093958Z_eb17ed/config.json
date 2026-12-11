@@ -1,0 +1,39 @@
+{
+  "model": "D:\\han1\\BTL_IOT\\send\\send\\host_v1\\models\\vosk-model-small-en-us-0.15",
+  "download_model": false,
+  "list_devices": false,
+  "device": 1,
+  "samplerate": 16000,
+  "threshold": 0.6,
+  "activity_floor": 0.003,
+  "activity_noise_ratio": 2.0,
+  "no_denoise": false,
+  "unrestricted": false,
+  "self_test": false,
+  "commands": {
+    "light one on": [
+      1,
+      "ON"
+    ],
+    "light one off": [
+      1,
+      "OFF"
+    ],
+    "light two on": [
+      2,
+      "ON"
+    ],
+    "light two off": [
+      2,
+      "OFF"
+    ],
+    "light three on": [
+      3,
+      "ON"
+    ],
+    "light three off": [
+      3,
+      "OFF"
+    ]
+  }
+}

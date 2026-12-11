@@ -1,0 +1,181 @@
+﻿actual,actuated_commands,case,expected,max_wait_ms,passed,policy,rejected_inputs,reversed_delivery_zero_latency,window_ms
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",2,agreement,"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",2,agreement,"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,quality_resolves_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,quality_resolves_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,weak_single,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,weak_single,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_0,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_0,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",2,agreement,"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",2,agreement,"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,quality_resolves_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,quality_resolves_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,weak_single,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,weak_single,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_0,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_0,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",2,agreement,"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",2,agreement,"[[""ACCEPT"", 2, ""ON""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,quality_resolves_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,quality_resolves_conflict,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,weak_single,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,weak_single,"[[""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_0,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_0,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",0.0,True,fcfs,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",590.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",1090.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",990.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1290.0,True,fusion,[],True,100.0
+"[[""AMBIGUOUS"", 2, null]]",0,balanced_conflict,"[[""AMBIGUOUS"", 2, null]]",990.0,True,fusion,[],False,100.0
+"[[""AMBIGUOUS"", 2, null]]",0,balanced_conflict,"[[""AMBIGUOUS"", 2, null]]",1290.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",990.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1290.0,True,fusion,[],True,100.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",590.0,True,fusion,[],False,100.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",1090.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",990.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1290.0,True,fusion,[],True,100.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_0,"[[""AMBIGUOUS"", 2, null]]",990.0,True,fusion,[],False,100.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_0,"[[""AMBIGUOUS"", 2, null]]",1290.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1390.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1690.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1190.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1490.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",990.0,True,fusion,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1290.0,True,fusion,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",790.0,True,fusion,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",1290.0,True,fusion,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1190.0,True,fusion,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1490.0,True,fusion,[],True,300.0
+"[[""AMBIGUOUS"", 2, null]]",0,balanced_conflict,"[[""AMBIGUOUS"", 2, null]]",1190.0,True,fusion,[],False,300.0
+"[[""AMBIGUOUS"", 2, null]]",0,balanced_conflict,"[[""AMBIGUOUS"", 2, null]]",1490.0,True,fusion,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1190.0,True,fusion,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1490.0,True,fusion,[],True,300.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",790.0,True,fusion,[],False,300.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",1290.0,True,fusion,[],True,300.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1190.0,True,fusion,[],False,300.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1490.0,True,fusion,[],True,300.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_0,"[[""AMBIGUOUS"", 2, null]]",1190.0,True,fusion,[],False,300.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_0,"[[""AMBIGUOUS"", 2, null]]",1490.0,True,fusion,[],True,300.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_100,"[[""AMBIGUOUS"", 2, null]]",1090.0,True,fusion,[],False,300.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_100,"[[""AMBIGUOUS"", 2, null]]",1390.0,True,fusion,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1390.0,True,fusion,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1690.0,True,fusion,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1190.0,True,fusion,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1490.0,True,fusion,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",990.0,True,fusion,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",1490.0,True,fusion,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1390.0,True,fusion,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1690.0,True,fusion,[],True,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,balanced_conflict,"[[""AMBIGUOUS"", 2, null]]",1390.0,True,fusion,[],False,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,balanced_conflict,"[[""AMBIGUOUS"", 2, null]]",1690.0,True,fusion,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1390.0,True,fusion,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1690.0,True,fusion,[],True,500.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",990.0,True,fusion,[],False,500.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",1490.0,True,fusion,[],True,500.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1390.0,True,fusion,[],False,500.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1690.0,True,fusion,[],True,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_0,"[[""AMBIGUOUS"", 2, null]]",1390.0,True,fusion,[],False,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_0,"[[""AMBIGUOUS"", 2, null]]",1690.0,True,fusion,[],True,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_100,"[[""AMBIGUOUS"", 2, null]]",1290.0,True,fusion,[],False,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_100,"[[""AMBIGUOUS"", 2, null]]",1590.0,True,fusion,[],True,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_300,"[[""AMBIGUOUS"", 2, null]]",1090.0,True,fusion,[],False,500.0
+"[[""AMBIGUOUS"", 2, null]]",0,time_gap_300,"[[""AMBIGUOUS"", 2, null]]",1490.0,True,fusion,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1390.0,True,fusion,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1690.0,True,fusion,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",590.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",1090.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",990.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1290.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""]]",990.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""]]",1290.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",990.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1290.0,True,priority,[],True,100.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",590.0,True,priority,[],False,100.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",1090.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",990.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1290.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_0,"[[""ACCEPT"", 2, ""OFF""]]",990.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_0,"[[""ACCEPT"", 2, ""OFF""]]",1290.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1390.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_100,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1690.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1190.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1490.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",990.0,True,priority,[],False,100.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1290.0,True,priority,[],True,100.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",790.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",1290.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1190.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1490.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""]]",1190.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""]]",1490.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1190.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1490.0,True,priority,[],True,300.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",790.0,True,priority,[],False,300.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",1290.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1190.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1490.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_0,"[[""ACCEPT"", 2, ""OFF""]]",1190.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_0,"[[""ACCEPT"", 2, ""OFF""]]",1490.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_100,"[[""ACCEPT"", 2, ""OFF""]]",1090.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_100,"[[""ACCEPT"", 2, ""OFF""]]",1390.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1390.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_300,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1690.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1190.0,True,priority,[],False,300.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1490.0,True,priority,[],True,300.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",990.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,voice_only,"[[""ACCEPT"", 2, ""ON""]]",1490.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1390.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,agreement,"[[""ACCEPT"", 2, ""ON""]]",1690.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""]]",1390.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,balanced_conflict,"[[""ACCEPT"", 2, ""OFF""]]",1690.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1390.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""ON""]]",1,quality_resolves_conflict,"[[""ACCEPT"", 2, ""ON""]]",1690.0,True,priority,[],True,500.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",990.0,True,priority,[],False,500.0
+"[[""REJECT"", 2, null]]",0,weak_single,"[[""REJECT"", 2, null]]",1490.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1390.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",2,independent_nodes,"[[""ACCEPT"", 1, ""OFF""], [""ACCEPT"", 3, ""ON""]]",1690.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_0,"[[""ACCEPT"", 2, ""OFF""]]",1390.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_0,"[[""ACCEPT"", 2, ""OFF""]]",1690.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_100,"[[""ACCEPT"", 2, ""OFF""]]",1290.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_100,"[[""ACCEPT"", 2, ""OFF""]]",1590.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_300,"[[""ACCEPT"", 2, ""OFF""]]",1090.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""]]",1,time_gap_300,"[[""ACCEPT"", 2, ""OFF""]]",1490.0,True,priority,[],True,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1390.0,True,priority,[],False,500.0
+"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",2,time_gap_500,"[[""ACCEPT"", 2, ""OFF""], [""ACCEPT"", 2, ""ON""]]",1690.0,True,priority,[],True,500.0

@@ -1,0 +1,115 @@
+{
+  "mote": {
+    "netstat_available": false,
+    "actuator_events": 182,
+    "actuator_results": {
+      "applied": 182
+    },
+    "netstat_samples": 0,
+    "etx_divisor_used": 1.0,
+    "etx": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null
+    },
+    "rpl_rank": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null
+    },
+    "parent_switches": 0,
+    "queue_occupancy": {
+      "n": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "max": null
+    },
+    "mac_retransmissions_max": null
+  },
+  "powertracker": {
+    "nodes": [
+      {
+        "node": "Sky_1",
+        "radio_on_pct": 99.76,
+        "radio_tx_pct": 0.18,
+        "radio_rx_pct": 0.18,
+        "radio_int_pct": 0.0,
+        "est_radio_power_mw": 65.2307
+      },
+      {
+        "node": "Sky_4",
+        "radio_on_pct": 99.95,
+        "radio_tx_pct": 0.09,
+        "radio_rx_pct": 0.27,
+        "radio_int_pct": 0.0,
+        "est_radio_power_mw": 65.3611
+      },
+      {
+        "node": "Sky_5",
+        "radio_on_pct": 99.81,
+        "radio_tx_pct": 0.05,
+        "radio_rx_pct": 0.3,
+        "radio_int_pct": 0.0,
+        "est_radio_power_mw": 65.2723
+      },
+      {
+        "node": "Sky_6",
+        "radio_on_pct": 99.8,
+        "radio_tx_pct": 0.04,
+        "radio_rx_pct": 0.32,
+        "radio_int_pct": 0.0,
+        "est_radio_power_mw": 65.2665
+      }
+    ],
+    "radio_duty_cycle_pct": {
+      "n": 4,
+      "mean": 99.83,
+      "std": 0.0829,
+      "min": 99.76,
+      "max": 99.95
+    },
+    "radio_tx_pct": {
+      "n": 4,
+      "mean": 0.09,
+      "std": 0.0638,
+      "min": 0.04,
+      "max": 0.18
+    },
+    "radio_rx_pct": {
+      "n": 4,
+      "mean": 0.2675,
+      "std": 0.0618,
+      "min": 0.18,
+      "max": 0.32
+    },
+    "est_radio_power_mw": {
+      "n": 4,
+      "mean": 65.2826,
+      "std": 0.0554,
+      "min": 65.2307,
+      "max": 65.3611
+    },
+    "power_model": "Telos/CC2420 @ 3.0V (TX 19.5mA, RX/Idle 21.8mA, Sleep 0.0051mA)"
+  },
+  "radiologger": {
+    "total_frames": 706,
+    "data_frames": 706,
+    "ack_frames": 0,
+    "fragmented_frames": 0,
+    "fragmentation_rate_pct": 0.0,
+    "data_frames_without_receiver": 0,
+    "no_receiver_pct": 0.0,
+    "total_mac_bytes": 62342,
+    "total_phy_bytes": 66578,
+    "app_payload_bytes": 2790,
+    "protocol_overhead_pct": 95.81,
+    "duration_s": 592.768,
+    "radio_throughput_Bps": 112.32,
+    "radio_frames_per_s": 1.191
+  }
+}

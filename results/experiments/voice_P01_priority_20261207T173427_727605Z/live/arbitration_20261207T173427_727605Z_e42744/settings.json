@@ -1,0 +1,15 @@
+{
+  "modality": "voice",
+  "policy": "priority",
+  "priority_source": "gesture",
+  "accept_threshold": 0.7,
+  "voice_threshold": 0.6,
+  "audio_source": "controlled_tts_sapi",
+  "gateway_url": "http://192.168.91.134:8000",
+  "local_only": false,
+  "synced_states": {
+    "1": "OFF",
+    "2": "OFF",
+    "3": "OFF"
+  }
+}

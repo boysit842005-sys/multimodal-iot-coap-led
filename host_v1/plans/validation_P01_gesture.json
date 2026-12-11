@@ -1,0 +1,104 @@
+{
+  "participant": "P01",
+  "modality": "gesture",
+  "split": "validation",
+  "seed": 262,
+  "trials": [
+    {
+      "trial_id": "validation-P01-gesture-0001",
+      "expected": "C6"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0002",
+      "expected": "C5"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0003",
+      "expected": "C4"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0004",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0005",
+      "expected": "C6"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0006",
+      "expected": "C4"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0007",
+      "expected": "C3"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0008",
+      "expected": "C3"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0009",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0010",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0011",
+      "expected": "C5"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0012",
+      "expected": "C3"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0013",
+      "expected": "C2"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0014",
+      "expected": "C6"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0015",
+      "expected": "C5"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0016",
+      "expected": "C4"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0017",
+      "expected": "C2"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0018",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0019",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0020",
+      "expected": "C2"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0021",
+      "expected": "C1"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0022",
+      "expected": "C1"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0023",
+      "expected": "NONE"
+    },
+    {
+      "trial_id": "validation-P01-gesture-0024",
+      "expected": "C1"
+    }
+  ]
+}

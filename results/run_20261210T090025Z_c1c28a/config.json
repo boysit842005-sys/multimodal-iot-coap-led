@@ -1,0 +1,39 @@
+{
+  "camera_index": 0,
+  "width": 640,
+  "height": 480,
+  "mirror": true,
+  "score_threshold": 0.7,
+  "hold_ms": 300,
+  "release_ms": 400,
+  "max_result_age_ms": 500,
+  "model_path": "models/gesture_recognizer.task",
+  "results_dir": "../results",
+  "commands": {
+    "Thumb_Up": {
+      "device_id": 1,
+      "action": "ON"
+    },
+    "Thumb_Down": {
+      "device_id": 1,
+      "action": "OFF"
+    },
+    "Victory": {
+      "device_id": 2,
+      "action": "ON"
+    },
+    "Closed_Fist": {
+      "device_id": 2,
+      "action": "OFF"
+    },
+    "Pointing_Up": {
+      "device_id": 3,
+      "action": "ON"
+    },
+    "Open_Palm": {
+      "device_id": 3,
+      "action": "OFF"
+    }
+  },
+  "running_mode": "LIVE_STREAM"
+}

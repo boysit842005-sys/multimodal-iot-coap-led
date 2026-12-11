@@ -1,0 +1,193 @@
+{
+  "plan": {
+    "participant": "P01",
+    "modality": "gesture",
+    "split": "test",
+    "seed": 261,
+    "trials": [
+      {
+        "trial_id": "test-P01-gesture-0001",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-gesture-0002",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-gesture-0003",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-gesture-0004",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-gesture-0005",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-gesture-0006",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-gesture-0007",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-gesture-0008",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-gesture-0009",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-gesture-0010",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-gesture-0011",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-gesture-0012",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-gesture-0013",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-gesture-0014",
+        "expected": "C6"
+      },
+      {
+        "trial_id": "test-P01-gesture-0015",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-gesture-0016",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-gesture-0017",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-gesture-0018",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-gesture-0019",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-gesture-0020",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-gesture-0021",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-gesture-0022",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-gesture-0023",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-gesture-0024",
+        "expected": "C2"
+      },
+      {
+        "trial_id": "test-P01-gesture-0025",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-gesture-0026",
+        "expected": "NONE"
+      },
+      {
+        "trial_id": "test-P01-gesture-0027",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-gesture-0028",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-gesture-0029",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-gesture-0030",
+        "expected": "C4"
+      },
+      {
+        "trial_id": "test-P01-gesture-0031",
+        "expected": "C1"
+      },
+      {
+        "trial_id": "test-P01-gesture-0032",
+        "expected": "C5"
+      },
+      {
+        "trial_id": "test-P01-gesture-0033",
+        "expected": "C3"
+      },
+      {
+        "trial_id": "test-P01-gesture-0034",
+        "expected": "C2"
+      }
+    ]
+  },
+  "arguments": {
+    "plan": "plans\\test_P01_gesture.json",
+    "gateway_url": "http://192.168.1.37:8000",
+    "gateway_timeout": 15.0,
+    "device": null,
+    "camera": 0,
+    "seconds": 5.0,
+    "policy": "priority",
+    "priority_source": "gesture",
+    "accept_threshold": 0.7,
+    "voice_activity_floor": 0.003,
+    "voice_activity_noise_ratio": 2.0,
+    "no_denoise": false,
+    "no_state_sync": false,
+    "local_only": false,
+    "out": "D:\\han1\\BTL_IOT\\send\\send\\results\\experiments"
+  },
+  "command": [
+    "D:\\han1\\BTL_IOT\\send\\send\\host_v1\\.venv313\\Scripts\\python.exe",
+    "-u",
+    "D:\\han1\\BTL_IOT\\send\\send\\host_v1\\main.py",
+    "--modality",
+    "gesture",
+    "--policy",
+    "priority",
+    "--priority-source",
+    "gesture",
+    "--camera",
+    "0",
+    "--gateway-url",
+    "http://192.168.1.37:8000",
+    "--gateway-timeout",
+    "15.0",
+    "--gateway-devices",
+    "1",
+    "2",
+    "3",
+    "--accept-threshold",
+    "0.7",
+    "--voice-activity-floor",
+    "0.003",
+    "--voice-activity-noise-ratio",
+    "2.0",
+    "--results-dir",
+    "D:\\han1\\BTL_IOT\\send\\send\\results\\experiments\\gesture_P01_priority_20261201T074951_899342Z\\live"
+  ],
+  "timing": "Cue time on host; includes human reaction. Not physical speech/gesture onset."
+}
